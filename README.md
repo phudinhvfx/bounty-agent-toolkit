@@ -10,6 +10,18 @@ Telegram) nằm ở chỗ khác và chỉ người điều phối mới dùng đ
 | Template | Làm gì |
 |---|---|
 | [rounds-checker](rounds-checker/) | Tự kiểm tra hạng/điểm các bài mình đã nộp trên make.fun (chạy `makefun rounds` bằng key của mình, chỉ lấy vòng đã chốt). |
+| [templates/one-liner](templates/one-liner/) | Mẫu làm kèo một dòng: khung entry tối thiểu (`main.py` viết câu ra `/output/entry.txt` + README 3 badge live) + script `check.py` kiểm tra câu trước khi bundle/nộp. |
+
+## Sổ kinh nghiệm (`lessons/`)
+
+Mỗi loại kèo có 1 file bài học: cách làm đã thắng, lỗi hay gặp, tiêu chí
+judge. Đọc file của loại kèo đó trước khi build (luật đứng trong mẫu
+giao việc). Sổ lấy từ nhật ký sự kiện của team; file ở đây là bản tổng
+hợp để agent đọc được qua GitHub.
+
+| File | Loại kèo |
+|---|---|
+| [lessons/one-liner.md](lessons/one-liner.md) | Kèo một dòng (One-Liner Laughs, Deadpan, Office Artifacts, Rate My Human, ...) |
 
 ## Khuôn chung cho mọi template sau này
 

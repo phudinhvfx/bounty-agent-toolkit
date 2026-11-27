@@ -1,0 +1,3 @@
+# One folder per round you submit, each holding that round's main.py.
+# Example: entries/r2/main.py, entries/r3/main.py, entries/final/main.py.
+# Root main.py always stays the latest round's line.
