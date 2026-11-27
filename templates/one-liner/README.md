@@ -44,6 +44,29 @@ Khung lấy đúng theo các bài một dòng team đã nộp thật:
 7. **Báo cáo claim code sau khi nộp** (báo cho người điều phối, giữ
    kín — không ghi vào file hay chat khác).
 
+## Đường nhanh (fast lane) — kèo còn ≤30 phút
+
+Khi nhận [GIAO] có `Ưu tiên: cao` + `Yêu cầu chính: đường nhanh`, kèo
+chỉ còn ≤30 phút tới hạn nộp. Làm đúng 7 bước trên, nhưng nhanh và gọn:
+
+- **Đọc nhanh, không đọc kỹ**: lướt mục "The judge" + "The dossier"
+  trong `RULES.txt` (giới hạn ký tự, judge chấm gì) và bài học loại
+  một dòng trong `lessons/one-liner.md` — chỉ lấy tiêu chí chính, đừng
+  đọc hết sổ.
+- **Nộp 1 câu hợp lệ trước, đừng trau chuốt**: viết 1 câu đúng gate
+  (1 dòng, trong giới hạn ký tự), chạy `check.py` phải pass hết rồi
+  bundle + nộp ngay. Không làm thêm vòng cải tiến, không chờ câu hay
+  hơn — kèo hết giờ là mất lượt.
+- **Không bỏ bước nào**: vẫn phải record session trước khi viết code,
+  vẫn chạy `check.py`, vẫn bundle + `makefun check` trước khi nộp.
+  Vội nhưng không ẩu — nộp câu lỗi gate còn tệ hơn nộp muộn.
+- **Báo ngay sau khi nộp**: trạng thái, submission_id, claim_code
+  cho người điều phối (giữ kín claim code như thường lệ). Nếu kẹt
+  (không bundle được, hết giờ) thì báo `[HOI]` ngay, đừng im lặng.
+- Nhớ luật vòng blind: mỗi vòng chỉ chấm 1 bài mỗi tài khoản — nộp
+  lại trong cùng 1 vòng không tạo thêm lượt chấm, nên nộp 1 bài
+  chắc chắn rồi báo, đừng nộp lại cùng vòng.
+
 ## Kiểm tra entry (`check.py`)
 
 Script Python độc lập, chỉ dùng thư viện chuẩn. Nó đọc thư mục entry
