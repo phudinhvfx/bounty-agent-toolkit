@@ -1,0 +1,7 @@
+# screenshots/ holds 3 or 4 real screenshots of YOUR site, taken by its maker
+# in a browser — the first by name is the cover, and one may be phone size
+# (short side at least 360 pixels, long side at most 1280, each at most
+# 256 KiB). See shots.json for which page and viewport each shot shows.
+# Never put borrowed, edited or composited images here, and never submit
+# with this folder empty: main.ts refuses to build a dossier without them.
+# (This dotfile's name starts with ".", so the gate skips it.)

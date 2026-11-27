@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riverside Community Library — Home</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <h1>Riverside Community Library</h1>
+    <p>A small neighbourhood library: what we hold, what gets read, when to visit.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h2>The library at a glance</h2>
+  <div class="kpi-grid" id="kpi-grid"></div>
+  <p class="source" id="kpi-source"></p>
+
+  <section class="card">
+    <h2>Checkouts through the year</h2>
+    <canvas class="chart" id="monthly-chart" width="640" height="260" aria-label="Bar chart of monthly checkouts in 2025"></canvas>
+    <p class="source" id="chart-source"></p>
+  </section>
+
+  <section class="card">
+    <h2>Most borrowed in 2025</h2>
+    <ol class="top-list" id="top-borrowed"></ol>
+    <p class="source">Source: Library catalogue export, 2025. See the full list on the <a href="catalogue.html">Catalogue</a> page.</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Riverside Community Library — a volunteer-run neighbourhood library. <span id="footer-year"></span></p>
+  </div>
+</footer>
+</body>
+</html>

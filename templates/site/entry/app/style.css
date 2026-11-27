@@ -1,0 +1,185 @@
+/* style.css — the site's only stylesheet.
+ *
+ * One job: make the three pages readable at a glance on desktop and on a
+ * phone, with one coherent palette and type scale. System fonts only: no
+ * webfont is fetched, so the first load stays small and the site works
+ * with no network. */
+
+:root {
+  --ink: #26302b;
+  --muted: #5c665f;
+  --paper: #faf5ec;
+  --card: #ffffff;
+  --header: #143c3c;
+  --header-ink: #f2ede2;
+  --accent: #1d6b5f;
+  --accent-soft: #dcebe6;
+  --line: #ddd5c3;
+  --warn: #8a5a00;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+header.site {
+  background: var(--header);
+  color: var(--header-ink);
+  padding: 1rem 1.25rem;
+}
+
+header.site .wrap,
+main.wrap,
+footer.site .wrap {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+header.site h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+header.site p { margin: 0; opacity: 0.85; }
+
+nav { margin-top: 0.75rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+nav a {
+  color: var(--header-ink);
+  text-decoration: none;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+
+nav a[aria-current="page"] {
+  background: var(--header-ink);
+  color: var(--header);
+}
+
+nav a:hover { border-color: var(--header-ink); }
+
+main.wrap { padding: 1.25rem; }
+
+h2 { font-size: 1.25rem; margin: 1.5rem 0 0.5rem; }
+h2:first-child { margin-top: 0; }
+
+p.source, p.note {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0.35rem 0 0;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin: 1rem 0 0.25rem;
+}
+
+.kpi {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+}
+
+.kpi-value { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.kpi-label { font-size: 0.9rem; color: var(--muted); }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-top: 1rem;
+}
+
+canvas.chart {
+  display: block;
+  width: 100%;
+  height: 260px;
+}
+
+ol.top-list { margin: 0.5rem 0 0; padding-left: 1.25rem; }
+ol.top-list li { margin: 0.35rem 0; }
+ol.top-list .rank {
+  display: inline-block;
+  width: 1.4rem;
+  height: 1.4rem;
+  line-height: 1.4rem;
+  text-align: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 0.35rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.controls input[type="search"],
+.controls select {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+}
+
+.controls button {
+  font: inherit;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.controls button:hover { background: var(--accent-soft); }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+}
+
+th, td {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+th { background: var(--accent-soft); }
+
+footer.site {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 1rem 1.25rem 2rem;
+}
+
+@media (max-width: 640px) {
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  header.site h1 { font-size: 1.25rem; }
+  canvas.chart { height: 220px; }
+  .controls input[type="search"] { flex: 1 1 100%; }
+}

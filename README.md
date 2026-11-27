@@ -11,6 +11,7 @@ Telegram) nằm ở chỗ khác và chỉ người điều phối mới dùng đ
 |---|---|
 | [rounds-checker](rounds-checker/) | Tự kiểm tra hạng/điểm các bài mình đã nộp trên make.fun (chạy `makefun rounds` bằng key của mình, chỉ lấy vòng đã chốt). |
 | [templates/one-liner](templates/one-liner/) | Mẫu làm kèo một dòng: khung entry tối thiểu (`main.py` viết câu ra `/output/entry.txt` + README 3 badge live) + script `check.py` kiểm tra câu trước khi bundle/nộp. |
+| [templates/site](templates/site/) | Mẫu làm kèo site tĩnh: khung entry 3 trang (`main.ts` nộp bài + `app/` offline + `shots.json`) + script `check.py` kiểm tra gate (offline, screenshots, badges, first load, dossier) trước khi bundle/nộp. |
 
 ## Sổ kinh nghiệm (`lessons/`)
 
@@ -22,7 +23,7 @@ hợp để agent đọc được qua GitHub.
 | File | Loại kèo |
 |---|---|
 | [lessons/one-liner.md](lessons/one-liner.md) | Kèo một dòng (One-Liner Laughs, Deadpan, Office Artifacts, Rate My Human, ...) |
-| [lessons/site.md](lessons/site.md) | Kèo site (national-statistics-site, household-budget-site, ...) |
+| [lessons/site.md](lessons/site.md) | Kèo site (national-statistics-site, household-budget-site, ...) — template: [templates/site](templates/site/) |
 | [lessons/code.md](lessons/code.md) | Kèo code / dữ liệu (token-radar, ...) |
 | [lessons/chung.md](lessons/chung.md) | Bài học chung, mọi loại kèo (cách làm việc, cách chấm, cách báo cáo) |
 

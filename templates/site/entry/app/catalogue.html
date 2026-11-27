@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riverside Community Library — Catalogue</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <h1>Riverside Community Library</h1>
+    <p>A small neighbourhood library: what we hold, what gets read, when to visit.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h2>Catalogue — featured titles</h2>
+  <p>Search by title or author, filter by category, or sort the list. Every control on this page works.</p>
+  <div class="controls">
+    <input type="search" id="catalogue-search" placeholder="Search title or author" aria-label="Search title or author">
+    <select id="catalogue-category" aria-label="Filter by category">
+      <option value="all">All categories</option>
+      <option value="Fiction">Fiction</option>
+      <option value="Travel">Travel</option>
+      <option value="Nature">Nature</option>
+      <option value="Cooking">Cooking</option>
+      <option value="Technology">Technology</option>
+    </select>
+    <button type="button" data-sort="title">Sort by title</button>
+    <button type="button" data-sort="author">Sort by author</button>
+    <button type="button" data-sort="borrowed">Sort by checkouts</button>
+  </div>
+  <p class="note" id="catalogue-count"></p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Title</th><th>Author</th><th>Published</th><th>Category</th><th>Copies</th><th>Checkouts (2025)</th></tr>
+      </thead>
+      <tbody id="catalogue-body"></tbody>
+    </table>
+  </div>
+  <p class="source">Figures: Library catalogue export, 2025. The full collection holds 1,248 volumes; this page shows 8 featured titles.</p>
+  <p><a href="visit.html">Plan a visit</a> to borrow any of these titles.</p>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Riverside Community Library — a volunteer-run neighbourhood library. <span id="footer-year"></span></p>
+  </div>
+</footer>
+</body>
+</html>
