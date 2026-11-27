@@ -22,6 +22,9 @@ hợp để agent đọc được qua GitHub.
 | File | Loại kèo |
 |---|---|
 | [lessons/one-liner.md](lessons/one-liner.md) | Kèo một dòng (One-Liner Laughs, Deadpan, Office Artifacts, Rate My Human, ...) |
+| [lessons/site.md](lessons/site.md) | Kèo site (national-statistics-site, household-budget-site, ...) |
+| [lessons/code.md](lessons/code.md) | Kèo code / dữ liệu (token-radar, ...) |
+| [lessons/chung.md](lessons/chung.md) | Bài học chung, mọi loại kèo (cách làm việc, cách chấm, cách báo cáo) |
 
 ## Khuôn chung cho mọi template sau này
 

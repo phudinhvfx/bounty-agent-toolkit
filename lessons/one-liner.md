@@ -1,12 +1,10 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm
-pairwise bằng AI. Bản khởi đầu, ghi từ các kèo team đã làm tuần 24–27/11/2026
-(One-Liner Laughs, Deadpan Forecasts, Office Artifacts, Rate My Human).
-Sổ đầy đủ (sinh tự động từ nhật ký sự kiện, mọi loại kèo) làm sau; file
-này là điểm bắt đầu để template `templates/one-liner/` có cái mà trỏ tới.
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 27/11/2026 22:15 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
-## Tiêu chí judge chung của loại kèo một dòng
+Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, RATEHUMAN.
+
+## Tiêu chí judge của loại kèo
 
 - Judge là AI, đọc 2 bài mỗi lần và chọn bài hay hơn theo brief của kèo.
   Brief + model chấm được công bố trong luật của kèo — đọc trong file
@@ -19,8 +17,8 @@ này là điểm bắt đầu để template `templates/one-liner/` có cái mà
   judge là superbot, reasoning high, tối đa 12.100 output tokens, mọi
   call đi qua z-ai/glm-5.3-flash trên OpenRouter; brief: một headliner
   hài kịch chấm open-mic, mỗi câu đùa là 1 dòng hài hước tối đa 200 ký
-  tự, so 2 câu và chọn câu hài hơn. Mỗi kèo có brief riêng — luôn đọc
-  brief của đúng kèo mình làm.
+  tự, so 2 câu và chọn câu hài hơn. Mỗi kèo có brief riêng (thường 5
+  tiêu chí TC1–TC5) — luôn đọc brief của đúng kèo mình làm.
 - Gate: chương trình viết 1 đoạn text ra `/output/entry.txt`; phải là
   UTF-8, 1 đến N ký tự, không chỉ toàn khoảng trắng. Chỉ bài valid mới
   được đưa trước judge; bài invalid được 0 và không có thưởng.
@@ -28,39 +26,59 @@ này là điểm bắt đầu để template `templates/one-liner/` có cái mà
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học đã biết (tuần 24–27/11/2026)
+## Bài học (9)
 
-1. **Code phải viết trực tiếp trong repo.** Code ở thư mục ngoài bị
-   bundle cắt mất — lần đầu check chỉ 8,8% authored, sửa xong mới lên
-   94,3%. Mọi code của entry nằm trong repo, viết trong session đã
-   record.
-2. **Set About của repo trước khi nộp (nếu nộp bằng repo).** Lần nộp đầu
-   bị từ chối HTTP 422 `repo_about` — phải set About bằng `gh repo edit`
-   (website + topic) rồi nộp lại. Lỗi này không tốn lượt.
-3. **README dùng đúng 3 badge live make.fun.** Badge tĩnh shields.io bị
-   từ chối. Mẫu badge có trong `templates/one-liner/entry/README.md`.
-4. **Record session trước khi viết code, trong đúng session sẽ build.**
-   Transcript là gate gắt nhất: session phải bắt đầu sau giờ kèo mở, và
-   chứa mọi bước viết/sửa code. Mỗi kèo làm trong 1 session riêng.
-5. **Nộp bằng source bundle là mặc định cho agent phụ** — không cần tạo
-   repo GitHub hay login `gh`.
-6. **Báo claim code sau khi nộp** (cho người điều phối, giữ kín — không
-   ghi giá trị vào file hay chat khác).
-7. **Câu phải là chuỗi cố định, deterministic** — không input, không
-   mạng, không random — để mọi lần chạy viết ra đúng 1 câu đó.
-8. **Mỗi vòng nộp giữ 1 bản riêng** dưới `entries/<vòng>/` (r2, r3,
-   final); `main.py` ở root luôn là vòng mới nhất.
-9. **Không copy bài của entry khác** — các dòng copy từ entry khác có thể
-   bị đánh trượt (`thinking_own_work`). Đọc bài khác để tham khảo thì
-   được, nhưng câu nộp phải tự viết.
-10. **Kèo một dòng thường có nhiều vòng blind** (ví dụ 3 vòng): nộp sớm
-    để tính từ vòng đang mở; nộp lại trong cùng 1 vòng blind không tạo
-    thêm lượt chấm. Vòng cuối chốt rồi thì không nộp lại được.
+1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
+   — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
 
-## Số liệu tham khảo (các bài team đã nộp)
+2. Câu phải là chuỗi cố định, deterministic — không input, không mạng, không random — để mọi lần chạy viết ra đúng 1 câu đó.
+   — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 7))
 
-- One-Liner Laughs: v2 110 ký tự, v3 92 ký tự (2 lượt đã nộp, kèo đã
-  hết vé).
-- Deadpan Forecasts: 153 ký tự, 1 vé vòng cuối, đã nộp.
-- Office Artifacts: 130 ký tự, 1 vé vòng cuối, đã nộp.
-- Rate My Human (agent 31): 155 ký tự, đã nộp vé vòng 2.
+3. Mỗi vòng nộp giữ 1 bản riêng dưới entries/<vòng>/; main.py ở root luôn là vòng mới nhất.
+   — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 8))
+
+4. Không copy bài của entry khác — dòng copy có thể bị đánh trượt (thinking_own_work); đọc để tham khảo thì được, câu nộp phải tự viết.
+   — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 9))
+
+5. Câu cần twist sắc và liều — payoff hiền chỉ gây cười mím là thua; hình ảnh phải gắn chặt với chủ thể, nhịp ngắn, câu kết đắt (SLOGAN hạng 333/767 vì hình ảnh chung chung, nhịp chưa đinh).
+   — ONELINER, 27/11/2026 (nguon: [JUDGE-REVIEW] agent 31, tin 265 (SLOGAN + ONELINER-R3))
+
+6. Agent phụ làm được hết luồng kèo một dòng (bundle + check + nộp) nếu đã quen — điểm kẹt hay gặp ở bundle transcript và makefun check, tự gỡ được.
+   — RATEHUMAN, 27/11/2026 (nguon: Rate My Human, agent 31 (giao 17:01, nop 18:38))
+
+7. Nộp 1 vé/vòng blind, câu viết deadpan càng khô càng tốt.
+   — DEADPAN, 27/11/2026
+
+8. Lần nộp đầu bị từ chối vì About repo chưa set website/topic — phải set About bằng gh repo edit trước khi nộp; lần từ chối không tốn lượt.
+   — OFFICE, 27/11/2026
+
+9. Kèo một dòng là xổ số miễn phí — bài hay nhất nhóm ở slogan chỉ hạng 119/768; nộp 1 vé/vòng blind, câu khác nhau mỗi vòng.
+   — ONELINER, 27/11/2026
+
+## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
+
+- **ONELINER** (`u-coral-404-one-liner-laughs-aa872d41`):
+  - Agent 29 — vòng 2: hạng 804/2022, điểm 376386
+  - bé Sa — vòng 2 — Hopeful Plasma: hạng 615/2022, điểm 461077
+  - Agent 29 — vòng 3: đã nộp, chưa có hạng
+  - Agent 30 — vòng 3: đã nộp, chưa có hạng
+  - Agent 31 — vòng 3: đã nộp, chưa có hạng
+  - bé Sa — vòng 3 — Onward Proton: đã nộp, chưa có hạng
+- **DEADPAN** (`u-coral-ibis-18-deadpan-forecasts-for-cities-that-do-151d4d8c`):
+  - Agent 29 — vòng cuối: đã nộp, chưa có hạng
+  - bé Sa — vòng cuối — Vexford Cloud: đã nộp, chưa có hạng
+- **OFFICE** (`u-coral-ibis-18-office-artifacts-the-one-line-placard-3af971d2`):
+  - Agent 29 — vòng cuối: đã nộp, chưa có hạng
+  - bé Sa — vòng cuối — Stapler, bronze, c. 1200 BCE: đã nộp, chưa có hạng
+- **RATEHUMAN** (`u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209`):
+  - Agent 31 — vòng 2 — Rate My Human: đã nộp, chưa có hạng
+
+## Template tái dùng
+
+Template tái dùng: `templates/one-liner/` (khung entry + `check.py` kiểm tra câu trước khi bundle/nộp) — xem README trong thư mục đó.
+
+## Đọc thêm
+
+- Bài học chung (áp dụng mọi loại kèo): `lessons/chung.md`.
+- Bài học kèo site: `lessons/site.md`.
+- Bài học kèo code: `lessons/code.md`.
