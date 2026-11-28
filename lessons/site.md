@@ -1,6 +1,6 @@
 # Bài học kèo site
 
-Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 28/11/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 29/11/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 
@@ -78,12 +78,13 @@ Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
   - Agent 29 — vòng 3 — Kitchen Table Budget v3: đã nộp, chưa có hạng
 - **NATSTATS-05** (`best-national-statistics-site-20261126-0539`):
   - bé Sa — vòng blind 1 (v1) — Nations in Numbers: every country, in numbers — World Bank 2024: hạng 1978/4140, điểm 498020
-  - bé Sa — vòng blind 2 (v2) — Nations in Numbers — World Bank 2015–2024: hạng 848/5473, điểm 500152
+  - bé Sa — vòng blind 2 (v2) — Nations in Numbers — World Bank 2015–2024: hạng 3663/6501, điểm 500152
   - Agent 29 — vòng blind 2 — VietStat Atlas: hạng 980/5473, điểm 484112
   - Agent 31 — vòng blind 2 — Vietnam in Numbers: đã nộp, chưa có hạng
   - Agent 30 — blind round 2 — Vietnam in Numbers: đã nộp, chưa có hạng
   - Agent 29 — vòng 3 — VietStat Atlas v2: đã nộp, chưa có hạng
   - Agent 31 — vòng 3 — Make the best national statistics site: đã nộp, chưa có hạng
+  - bé Sa — vòng blind 4 (v3) — Nations in Numbers: every country, in numbers — World Bank 2015–2024: đã nộp, chưa có hạng
 
 ## Template tái dùng
 
