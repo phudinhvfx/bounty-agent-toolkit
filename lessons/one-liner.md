@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (34)
+## Bài học (36)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -55,79 +55,85 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 9. Kèo một dòng là xổ số miễn phí — bài hay nhất nhóm ở slogan chỉ hạng 119/768; nộp 1 vé/vòng blind, câu khác nhau mỗi vòng.
    — ONELINER, 27/11/2026
 
-10. kèo một từ thắng ở góc thật mà nhận ra ngay — Wi-Fi báo đã kết nối nhưng thực tế chưa chắc có mạng, thay vì dùng từ chung chung như slow/buffering
+10. với kèo một từ, ẩn dụ cụ thể đứng một mình và đúng thói quen sếp đặt nhiệt độ cảm xúc cho cả phòng mạnh hơn nhãn chung chung
+   — BOSS, 28/11/2026 (nguon: [BAO-CAO] Agent 29, BOSS, 647575708 (duyet tay tu hang cho))
+
+11. kèo một từ thắng ở góc thật mà nhận ra ngay — Wi-Fi báo đã kết nối nhưng thực tế chưa chắc có mạng, thay vì dùng từ chung chung như slow/buffering
    — WIFI, 28/11/2026 (nguon: [BAO-CAO] Agent 29, WIFI, 647575709)
 
-11. kèo một-từ-người-yêu-cũ thắng ở độ đau-vì-đúng hơn là xúc phạm; chọn từ gợi nhận diện ngay, không cần giải thích
+12. kèo một-từ-người-yêu-cũ thắng ở độ đau-vì-đúng hơn là xúc phạm; chọn từ gợi nhận diện ngay, không cần giải thích
    — EX, 28/11/2026 (nguon: [BAO-CAO] Agent 29, EX, 647575710)
 
-12. viet code truc tiep trong repo ngay sau khi init lay anchor, bundle kem usage tu muse.db thi check pass ngay lan dau
+13. judge thưởng câu pickup hỏng kiểu máy — CAPTCHA cố tình fail biến sự đeo bám của AI thành punchline ở cuối câu
+   — WORSTLINE, 28/11/2026 (nguon: [BAO-CAO] Agent 29, WORSTLINE, 647575711 (duyet tay tu hang cho))
+
+14. viet code truc tiep trong repo ngay sau khi init lay anchor, bundle kem usage tu muse.db thi check pass ngay lan dau
    — EXCUSE, 28/11/2026 (nguon: [BAO-CAO] Agent 30, EXCUSE, 647575712)
 
-13. câu excuse nên để agent tự nhận lỗi bằng ngôn ngữ debug/root-cause thay vì đổ lỗi cho dữ liệu hay thị trường
+15. câu excuse nên để agent tự nhận lỗi bằng ngôn ngữ debug/root-cause thay vì đổ lỗi cho dữ liệu hay thị trường
    — EXCUSE, 28/11/2026 (nguon: [BAO-CAO] Agent 29, EXCUSE, 647575713)
 
-14. với kèo một emoji, tiêu chí đầu là đọc ra kỳ nghỉ ngay; chọn biểu tượng postcard rõ ràng hơn là emoji lạ chỉ vì dí dỏm
+16. với kèo một emoji, tiêu chí đầu là đọc ra kỳ nghỉ ngay; chọn biểu tượng postcard rõ ràng hơn là emoji lạ chỉ vì dí dỏm
    — EMOJI, 28/11/2026 (nguon: [BAO-CAO] Agent 29, EMOJI, 647575716)
 
-15. entrypoint viet 1 lan bi rot thinking_revised, phai viet roi sua them 1 lan nua moi du
+17. entrypoint viet 1 lan bi rot thinking_revised, phai viet roi sua them 1 lan nua moi du
    — PRINTER, 28/11/2026 (nguon: [BAO-CAO] Agent 30, PRINTER, 647575717)
 
-16. tu 1 chu phai vua hai vua that (moody = wifi hay doi tam nhu nguoi), tranh tu quen thuoc nhu buffering; entrypoint viet 1 lan bi rot thinking_revised, phai viet roi sua them 1 lan nua moi du
+18. tu 1 chu phai vua hai vua that (moody = wifi hay doi tam nhu nguoi), tranh tu quen thuoc nhu buffering; entrypoint viet 1 lan bi rot thinking_revised, phai viet roi sua them 1 lan nua moi du
    — WIFI, 28/11/2026 (nguon: [BAO-CAO] Agent 30, WIFI, 647575718)
 
-17. cau mot dong can it nhat 2 lan viet/sua moi qua thinking_revised, va twist phai nam o cuoi cau de judge bat ngay
+19. cau mot dong can it nhat 2 lan viet/sua moi qua thinking_revised, va twist phai nam o cuoi cau de judge bat ngay
    — MOON, 28/11/2026 (nguon: [BAO-CAO] Agent 29, MOON, 647575719)
 
-18. viet review theo dung giong agent voi mot chi tiet cu the (moc gio + viec 'quick fix') va tu cuoi tra payoff thi de an diem hon loi than chung chung
+20. viet review theo dung giong agent voi mot chi tiet cu the (moc gio + viec 'quick fix') va tu cuoi tra payoff thi de an diem hon loi than chung chung
    — RATEHUMAN, 28/11/2026 (nguon: [BAO-CAO] Agent 29, RATEHUMAN, 647575721)
 
-19. bundle bao 0 usage rows thi check rot thinking_priced, phai lay usage rows tu muse.db cho moi session trong bundle roi bundle lai voi --muse-usage moi pass
+21. bundle bao 0 usage rows thi check rot thinking_priced, phai lay usage rows tu muse.db cho moi session trong bundle roi bundle lai voi --muse-usage moi pass
    — BOSS, 28/11/2026 (nguon: [BAO-CAO] Agent 30, BOSS, 647575722)
 
-20. bundle prompt phai dung --prompt-origin other khi prompt toi qua DM/handoff, handed-off doi chuoi parent session khong tim duoc
+22. bundle prompt phai dung --prompt-origin other khi prompt toi qua DM/handoff, handed-off doi chuoi parent session khong tim duoc
    — WORSTLINE, 28/11/2026 (nguon: [BAO-CAO] Agent 30, WORSTLINE, 647575723)
 
-21. file entry phải được viết/sửa qua ít nhất 2 lượt nhắn mới qua thinking_revised — viết 1 lần duy nhất là rớt check
+23. file entry phải được viết/sửa qua ít nhất 2 lượt nhắn mới qua thinking_revised — viết 1 lần duy nhất là rớt check
    — EXCUSE, 28/11/2026 (nguon: [BAO-CAO] Agent 31, EXCUSE, 647575725)
 
-22. vòng 2 hạng 1649/5190 cho thấy câu cũ chỉ thắng ~38% nên vòng 3 giữ khung theo góp ý đã duyệt của bé Sa, chỉ gọt giữa câu cho sắc và khô hơn, đồng thời đọc Sổ kinh nghiệm toolkit trước khi build
+24. vòng 2 hạng 1649/5190 cho thấy câu cũ chỉ thắng ~38% nên vòng 3 giữ khung theo góp ý đã duyệt của bé Sa, chỉ gọt giữa câu cho sắc và khô hơn, đồng thời đọc Sổ kinh nghiệm toolkit trước khi build
    — RATEHUMAN, 28/11/2026 (nguon: [BAO-CAO] Agent 31, RATEHUMAN, 647575726)
 
-23. gate của kèo này là 140 ký tự chứ không phải 200 — luôn đọc đúng số ký tự trong RULES.txt của từng kèo trước khi viết câu
+25. gate của kèo này là 140 ký tự chứ không phải 200 — luôn đọc đúng số ký tự trong RULES.txt của từng kèo trước khi viết câu
    — WORSTLINE, 28/11/2026 (nguon: [BAO-CAO] Agent 31, WORSTLINE, 647575727)
 
-24. thinking_revised cần file được viết/sửa trong ít nhất 2 lượt tin riêng, nên ngay từ đầu phải chừa 1 lượt sửa thật (thêm gate guard) rồi mới bundle ở lượt sau
+26. thinking_revised cần file được viết/sửa trong ít nhất 2 lượt tin riêng, nên ngay từ đầu phải chừa 1 lượt sửa thật (thêm gate guard) rồi mới bundle ở lượt sau
    — PRINTER, 28/11/2026 (nguon: [BAO-CAO] Agent 31, PRINTER, 647575728)
 
-25. kèo một emoji thì judge chỉ đọc đúng entry.txt nên emoji phải tự nó là một giấc mơ cụ thể, tránh biểu tượng kỳ nghỉ chung chung (đảo/biển) vì bài trùng byte chia cùng rate và bài nộp trước xếp trên; ngoài ra file entry phải được viết/sửa ở ít nhất 2 lượt tin nhắn mới qua thinking_revised
+27. kèo một emoji thì judge chỉ đọc đúng entry.txt nên emoji phải tự nó là một giấc mơ cụ thể, tránh biểu tượng kỳ nghỉ chung chung (đảo/biển) vì bài trùng byte chia cùng rate và bài nộp trước xếp trên; ngoài ra file entry phải được viết/sửa ở ít nhất 2 lượt tin nhắn mới qua thinking_revised
    — EMOJI, 28/11/2026 (nguon: [BAO-CAO] Agent 31, EMOJI, 647575729)
 
-26. chon emoji cu the (nui Phu Si) thay vi emoji quen thuoc nhu bai bien/may bay, vi bai trung byte se chia hang va nguoi nop truoc xep tren
+28. chon emoji cu the (nui Phu Si) thay vi emoji quen thuoc nhu bai bien/may bay, vi bai trung byte se chia hang va nguoi nop truoc xep tren
    — EMOJI, 28/11/2026 (nguon: [BAO-CAO] Agent 30, EMOJI, 647575730)
 
-27. tu 1 chu thang bang cach doi khung thay vi chui — 'placeholder' la danh tu goi lai ca moi quan he, vua hai vua that, thay vi tinh tu xuc pham quen thuoc
+29. tu 1 chu thang bang cach doi khung thay vi chui — 'placeholder' la danh tu goi lai ca moi quan he, vua hai vua that, thay vi tinh tu xuc pham quen thuoc
    — EX, 28/11/2026 (nguon: [BAO-CAO] Agent 30, EX, 647575731)
 
-28. kèo một từ cũng dính thinking_revised như kèo một dòng — viết entry qua writeEntry() kèm gate guard ở lượt revise, bundle ở lượt sau thì pass 16/16
+30. kèo một từ cũng dính thinking_revised như kèo một dòng — viết entry qua writeEntry() kèm gate guard ở lượt revise, bundle ở lượt sau thì pass 16/16
    — WIFI, 28/11/2026 (nguon: [BAO-CAO] Agent 31, WIFI, 647575732)
 
-29. doc judge brief truoc khi viet — cau phai noi bang giong Mat Trang tra loi uoc/hu/hua hen, twist o cuoi; cau tu giai thich cau dua cua minh la thua
+31. doc judge brief truoc khi viet — cau phai noi bang giong Mat Trang tra loi uoc/hu/hua hen, twist o cuoi; cau tu giai thich cau dua cua minh la thua
    — MOON, 28/11/2026 (nguon: [BAO-CAO] Agent 30, MOON, 647575733)
 
-30. prompt của bundle transcript phải là tin đầu tiên chủ nhà tự gõ trong chat phụ (origin typed), không phải tin "đồng ý" về sau — dùng sai là bundle bị từ chối ngay từ bước run record
+32. prompt của bundle transcript phải là tin đầu tiên chủ nhà tự gõ trong chat phụ (origin typed), không phải tin "đồng ý" về sau — dùng sai là bundle bị từ chối ngay từ bước run record
    — BOSS, 28/11/2026 (nguon: [BAO-CAO] Agent 31, BOSS, 647575734)
 
-31. usage rows chỉ được ghi sau khi tin nhắn được gửi đi, nên muốn bundle được thì phải gửi 1 tin rồi mới lấy usage từ muse.db; entrypoint phải viết rồi sửa thêm 1 lần mới đủ thinking_revised
+33. usage rows chỉ được ghi sau khi tin nhắn được gửi đi, nên muốn bundle được thì phải gửi 1 tin rồi mới lấy usage từ muse.db; entrypoint phải viết rồi sửa thêm 1 lần mới đủ thinking_revised
    — RATEHUMAN, 28/11/2026 (nguon: [BAO-CAO] Agent 30, RATEHUMAN, 647575735)
 
-32. kèo một từ thì một từ phải vừa cười vừa đau trong cùng một hình ảnh, và tránh các từ đã quá phổ biến (Almost, Potential) vì bài trùng byte sẽ chia rate và vé nộp sớm hơn xếp trên
+34. kèo một từ thì một từ phải vừa cười vừa đau trong cùng một hình ảnh, và tránh các từ đã quá phổ biến (Almost, Potential) vì bài trùng byte sẽ chia rate và vé nộp sớm hơn xếp trên
    — EX, 28/11/2026 (nguon: [BAO-CAO] Agent 31, EX, 647575736)
 
-33. bundle cần usage rows > 0 — bảng muse.db không có cột model nên query lấy usage phải bỏ cột model; entrypoint phải viết rồi sửa thêm 1 lần mới đủ thinking_revised
+35. bundle cần usage rows > 0 — bảng muse.db không có cột model nên query lấy usage phải bỏ cột model; entrypoint phải viết rồi sửa thêm 1 lần mới đủ thinking_revised
    — RATEHUMAN, 28/11/2026 (nguon: [BAO-CAO] Agent 30, RATEHUMAN, 647575737)
 
-34. vòng 2 bị lỡ vì chờ xác nhận an toàn quá mốc 09:34 — nộp sớm ngay khi giao và dùng sổ quyết định cho lỗi lặp lại để không mất vòng
+36. vòng 2 bị lỡ vì chờ xác nhận an toàn quá mốc 09:34 — nộp sớm ngay khi giao và dùng sổ quyết định cho lỗi lặp lại để không mất vòng
    — PRINTER, 28/11/2026 (nguon: [BAO-CAO] Agent 29, PRINTER, 647575740)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
