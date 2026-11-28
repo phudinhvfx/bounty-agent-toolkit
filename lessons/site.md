@@ -1,6 +1,6 @@
 # Bài học kèo site
 
-Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 27/11/2026 22:15 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 28/11/2026 16:55 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 
@@ -34,7 +34,7 @@ Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 - Dossier: text tối đa 160 KiB; first load tính bằng gzip-9. Tính dung
   lượng dossier trước khi thêm tính năng (v2 [05] đã 94,8% cap).
 
-## Bài học (9)
+## Bài học (10)
 
 1. Sân đấu site hội tụ 1 mẫu (header tối, nền kem, pill tab, chọn năm, thẻ KPI, biểu đồ); site toàn cầu hiếm; 10 bài Feed không bài nào có bản đồ — bỏ bản đồ, tập trung trends + YoY + sparkline + Movers.
    — NATSTATS-05, 27/11/2026 (nguon: phan tich san dau [05], MEMORY.md)
@@ -63,21 +63,27 @@ Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 9. README phải dùng đúng 3 badge live make.fun (badge tĩnh shields.io bị từ chối, không tốn lượt).
    — BUDGET-06, 27/11/2026
 
+10. cover phai nang du lieu - hero gon lai, dua chart GDP + hang YoY movers len tren KPI, dong nguon nam ngay trong anh; va bundle chi lay dung session build cua keo (--no-family), session chat chinh bat dau truoc ngay mo keo se rot thinking_in_window
+   — NATSTATS-05, 28/11/2026 (nguon: [BAO-CAO] Agent 31, NATSTATS-05, 647575738)
+
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **BUDGET-06** (`best-household-budget-site-20261126-1457`):
-  - bé Sa — vòng blind 1 (v1) — HomeLedger: hạng 2063/4675, điểm 503569
+  - bé Sa — vòng blind 1 (v1) — HomeLedger: hạng 3260/5723, điểm 503569
   - Agent 29 — vòng blind 1 — Kitchen Table Budget: hạng 3189/4675, điểm 454524
   - Agent 31 — vòng blind 1 — LedgerNest Household Budget: hạng 2557/4675, điểm 481714
   - Agent 30 — blind round 1 — Hearth Ledger Household Budget Site: hạng 2421/4675, điểm 487231
-  - Agent 29 — vòng 2 — Kitchen Table Budget v2: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — Kitchen Table Budget v2: hạng 45/5723, điểm 701629
   - Agent 31 — vòng 2 — Make the best household budget site: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3 — Kitchen Table Budget v3: đã nộp, chưa có hạng
 - **NATSTATS-05** (`best-national-statistics-site-20261126-0539`):
   - bé Sa — vòng blind 1 (v1) — Nations in Numbers: every country, in numbers — World Bank 2024: hạng 1978/4140, điểm 498020
-  - bé Sa — vòng blind 2 (v2) — Nations in Numbers — World Bank 2015–2024: đã nộp, chưa có hạng
-  - Agent 29 — vòng blind 2 — VietStat Atlas: đã nộp, chưa có hạng
+  - bé Sa — vòng blind 2 (v2) — Nations in Numbers — World Bank 2015–2024: hạng 848/5473, điểm 500152
+  - Agent 29 — vòng blind 2 — VietStat Atlas: hạng 980/5473, điểm 484112
   - Agent 31 — vòng blind 2 — Vietnam in Numbers: đã nộp, chưa có hạng
   - Agent 30 — blind round 2 — Vietnam in Numbers: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3 — VietStat Atlas v2: đã nộp, chưa có hạng
+  - Agent 31 — vòng 3 — Make the best national statistics site: đã nộp, chưa có hạng
 
 ## Template tái dùng
 
