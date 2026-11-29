@@ -1,6 +1,6 @@
 # Bài học kèo site
 
-Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 29/11/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 29/11/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 
@@ -84,7 +84,7 @@ Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
   - Agent 30 — blind round 2 — Vietnam in Numbers: đã nộp, chưa có hạng
   - Agent 29 — vòng 3 — VietStat Atlas v2: đã nộp, chưa có hạng
   - Agent 31 — vòng 3 — Make the best national statistics site: đã nộp, chưa có hạng
-  - bé Sa — vòng blind 4 (v3) — Nations in Numbers: every country, in numbers — World Bank 2015–2024: đã nộp, chưa có hạng
+  - bé Sa — vòng blind 4 (v3) — Nations in Numbers: every country, in numbers — World Bank 2015–2024: hạng 1278/7433, điểm 349207
 
 ## Template tái dùng
 
