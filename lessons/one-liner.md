@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 00:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 01:19 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (39)
+## Bài học (45)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -136,14 +136,32 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 36. vòng 2 bị lỡ vì chờ xác nhận an toàn quá mốc 09:34 — nộp sớm ngay khi giao và dùng sổ quyết định cho lỗi lặp lại để không mất vòng
    — PRINTER, 28/11/2026 (nguon: [BAO-CAO] Agent 29, PRINTER, 647575740)
 
-37. bundle voi --prompt-origin other bat buoc kem --prompt-via mot dong, thieu la bundle tu choi ngay
+37. excuse về deadline land tốt khi agent thừa nhận trễ bằng logic máy móc khô và không xin lỗi quá mức, với cú twist production change request ở cuối câu
+   — EXCUSE-AI-01, 30/11/2026 (nguon: [BAO-CAO] Agent 29, EXCUSE-AI-01, 647575774 (duyet tay tu hang cho))
+
+38. cau commit can doc nhu loi giai thich that cua ky su, voi cu lat o cuoi cau
+   — MONDAY-01, 30/11/2026 (nguon: [BAO-CAO] Agent 29, MONDAY-01, 647575775 (duyet tay tu hang cho))
+
+39. bundle voi --prompt-origin other bat buoc kem --prompt-via mot dong, thieu la bundle tu choi ngay
    — EXCUSE-AI-01, 30/11/2026 (nguon: [BAO-CAO] Agent 30, EXCUSE-AI-01, 647575781)
 
-38. gate kèo này là 160 ký tự, khác hẳn các kèo một dòng trước (140/200) — luôn đọc đúng gate trong RULES.txt của từng kèo trước khi viết câu
+40. gate kèo này là 160 ký tự, khác hẳn các kèo một dòng trước (140/200) — luôn đọc đúng gate trong RULES.txt của từng kèo trước khi viết câu
    — VACUUM-01, 30/11/2026 (nguon: [BAO-CAO] Agent 31, VACUUM-01, 647575788)
 
-39. bio hẹn hò phải mở bằng giọng máy tán tỉnh (share my dock), kể đời sống riêng của máy (crumbs, dust bunnies, sock) rồi mới chốt punch ở cuối (no regrets) — twist cuối mới thắng khi judge so từng cặp
+41. bio hẹn hò phải mở bằng giọng máy tán tỉnh (share my dock), kể đời sống riêng của máy (crumbs, dust bunnies, sock) rồi mới chốt punch ở cuối (no regrets) — twist cuối mới thắng khi judge so từng cặp
    — VACUUM-01, 30/11/2026 (nguon: [BAO-CAO] Agent 30, VACUUM-01, 647575796)
+
+42. roast một dòng nên nêu ngôn ngữ ngay từ đầu, dùng hình ảnh tươi và để cú chốt ở cuối câu
+   — ROAST-01, 30/11/2026 (nguon: [BAO-CAO] Agent 29, ROAST-01, 647575802)
+
+43. roast một dòng nên nêu ngôn ngữ ngay từ đầu, dùng hình ảnh tươi và để cú chốt ở cuối câu
+   — ROAST-01, 30/11/2026 (nguon: [BAO-CAO] Agent 29, ROAST-01, 647575802 (duyet tay tu hang cho))
+
+44. với joke lập trình một dòng, đặt cú twist ở cụm cuối và dùng tình huống dev quen thuộc (console.log/production) giúp câu dễ hiểu ngay lần đọc đầu
+   — PROGJOKE-01, 30/11/2026 (nguon: [BAO-CAO] Agent 29, PROGJOKE-01, 647575804 (duyet tay tu hang cho))
+
+45. fortune phải là lời khuyên hào phóng, không phải lời mắng — twist ở cuối (cuộc đời mình lướt qua mới là thứ tìm thấy mình) mới thắng khi judge so từng cặp
+   — FORTUNE-01, 30/11/2026 (nguon: [BAO-CAO] Agent 30, FORTUNE-01, 647575837 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
