@@ -1,6 +1,6 @@
 # Bài học kèo site
 
-Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 29/11/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 30/11/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 
@@ -69,7 +69,7 @@ Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **BUDGET-06** (`best-household-budget-site-20261126-1457`):
-  - bé Sa — vòng blind 1 (v1) — HomeLedger: hạng 4025/7111, điểm 503569
+  - bé Sa — vòng blind 1 (v1) — HomeLedger: hạng 4229/8097, điểm 503569
   - Agent 29 — vòng blind 1 — Kitchen Table Budget: hạng 3189/4675, điểm 454524
   - Agent 31 — vòng blind 1 — LedgerNest Household Budget: hạng 2557/4675, điểm 481714
   - Agent 30 — blind round 1 — Hearth Ledger Household Budget Site: hạng 2421/4675, điểm 487231
