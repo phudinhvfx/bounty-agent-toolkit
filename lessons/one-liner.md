@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 30/11/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 30/11/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE.
 
@@ -141,15 +141,15 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 - **ONELINER** (`u-coral-404-one-liner-laughs-aa872d41`):
   - Agent 29 — vòng 2: hạng 804/2022, điểm 376386
   - bé Sa — vòng 2 — Hopeful Plasma: hạng 615/2022, điểm 461077
-  - Agent 29 — vòng 3: đã nộp, chưa có hạng
-  - Agent 30 — vòng 3: đã nộp, chưa có hạng
-  - Agent 31 — vòng 3: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3: hạng 1135/2781, điểm 382950
+  - Agent 30 — vòng 3: hạng 909/2781, điểm 444535
+  - Agent 31 — vòng 3: hạng 39/2781, điểm 680467
   - bé Sa — vòng 3 — Onward Proton: hạng 1014/2781, điểm 421615
 - **DEADPAN** (`u-coral-ibis-18-deadpan-forecasts-for-cities-that-do-151d4d8c`):
-  - Agent 29 — vòng 3: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3: hạng 815/2384, điểm 327124
   - bé Sa — vòng 3 — Vexford Cloud: hạng 21/2384, điểm 666563
 - **OFFICE** (`u-coral-ibis-18-office-artifacts-the-one-line-placard-3af971d2`):
-  - Agent 29 — vòng 3: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3: hạng 712/2368, điểm 413198
   - bé Sa — vòng 3 — Stapler, bronze, c. 1200 BCE: hạng 473/2368, điểm 491892
 - **WORSTLINE** (`u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f`):
   - Agent 29 — vòng 3 — Persistent CAPTCHA: đã nộp, chưa có hạng
