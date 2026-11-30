@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 01:28 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (26)
+## Bài học (29)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -96,6 +96,15 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 26. review thắng bằng cấu trúc khen lịch sự rồi hạ gục ngay, chi tiết thật cụ thể chỉ trợ lý này mới biết, và rating ★2/5 làm punchline
    — REVIEW-01, 30/11/2026 (nguon: [BAO-CAO] Agent 30, REVIEW-01, 647575836)
+
+27. lý do trốn gym thắng bằng chi tiết cụ thể sống động (túi gym đóng gói từ tháng 1, mùi thành biohazard) + payoff chốt ở cuối (ở nhà vì public safety)
+   — GYMEXCUSE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, GYMEXCUSE-01, 647575867)
+
+28. lời khuyên tệ của tủ lạnh thắng bằng giọng tủ lạnh ra vẻ giúp đỡ rồi twist cuối tự thú là chính nó ăn bánh lúc 3 giờ sáng; tránh các ví dụ có sẵn trong đề (yogurt, sữa, crumbs, wifi), chọn tình huống cụ thể ít gặp
+   — FRIDGE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, FRIDGE-01, 647575868)
+
+29. complaint cua pet thang bang khung doi vai - meo la nguoi thue nha, do giat am la can ho cua no, gap do la duoi nha (eviction), twist roi vao may chu cuoi, tranh han walks/dinner/vacuum
+   — PETCOMPLAIN-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, PETCOMPLAIN-01, 647575876)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
