@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 06:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (43)
+## Bài học (44)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -156,6 +156,9 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 43. fortune phải là lời khuyên hào phóng, không phải lời mắng — twist ở cuối (cuộc đời mình lướt qua mới là thứ tìm thấy mình) mới thắng khi judge so từng cặp
    — FORTUNE-01, 30/11/2026 (nguon: [BAO-CAO] Agent 30, FORTUNE-01, 647575837 (duyet tay tu hang cho))
+
+44. kèo one-liner chung thắng bằng cách reframe thứ quen thuộc (báo cáo screen time thành performance review của sếp), twist rơi vào mấy chữ cuối thì judge mới chấm cao ở tiêu chí setup + payoff
+   — FUNNYLINE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, FUNNYLINE-01, 647575873 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
