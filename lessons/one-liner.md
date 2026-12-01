@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 06:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (44)
+## Bài học (49)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -159,6 +159,21 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 44. kèo one-liner chung thắng bằng cách reframe thứ quen thuộc (báo cáo screen time thành performance review của sếp), twist rơi vào mấy chữ cuối thì judge mới chấm cao ở tiêu chí setup + payoff
    — FUNNYLINE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, FUNNYLINE-01, 647575873 (duyet tay tu hang cho))
+
+45. quote anchor đầy đủ bằng lệnh riêng trước khi viết thì thinking_fresh pass hẳn; từ 1 chữ thắng bằng hậu tố -day kiểu tên ngày để đọc như tên thật, brisk, vào câu "See you Startday" tự nhiên
+   — MONDAYWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, MONDAYWORD-01, 647575906)
+
+46. gate kèo một từ này chỉ 16 ký tự (hẹp hơn các kèo một từ trước) nên luôn đọc gate trong RULES.txt; và tránh hẳn các cụm từ đông nhất của field (buffering/reboot/snooze) — một nghi thức sáng thứ Hai cụ thể, nhận ra ngay sẽ ăn điểm hơn nhãn cảm xúc chung chung
+   — ONEWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, ONEWORD-01, 647575919)
+
+47. từ thay Monday phải đọc như tên lịch thật (ngắn, dễ nói, cảm giác đầu tuần brisk) hơn là mô tả hay trò đùa; "Primeday" giữ nghĩa ngày đầu mà vẫn trượt vào câu như Monday
+   — MONDAYWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, MONDAYWORD-01, 647575930)
+
+48. một từ Monday cần cảm giác nhận ra ngay nhưng tránh từ hiển nhiên; "Jetlagged" gói cảm giác lệch nhịp đầu tuần trong một từ
+   — ONEWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ONEWORD-01, 647575935)
+
+49. gate 80 ký tự của kèo fortune chật hơn hẳn các kèo one-liner trước — né góc feed/tab đã đông cả nghìn bài, đâm vào sự chắc chắn giả của mọi giọng nói năm 2026 và chốt bằng hành động nhỏ nhất: chờ
+   — FORTUNE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, FORTUNE-01, 647575956)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
