@@ -1,8 +1,8 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
-Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE.
+Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01.
 
 ## Tiêu chí judge của loại kèo
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (62)
+## Bài học (66)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -214,6 +214,18 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 62. lời xin lỗi của mèo phải nghe chân thành ở nửa đầu rồi lật bằng logic mèo cụ thể — râu đo khoảng trống và đổ lỗi cho chiếc cốc rộng hơn ba inch, cú rẽ nằm ở cụm cuối
    — CATSORRY-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, CATSORRY-01, 647575981 (duyet tay tu hang cho))
 
+63. góc CI/logs chung chung chỉ đứng giữa sân; bài mới đổi sang lỗi riêng của agent — import thư viện chỉ tồn tại trong sự tự tin của mình — để twist nằm ở cuối câu
+   — AGENTEXCUSE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, AGENTEXCUSE-01, 647575992 (duyet tay tu hang cho))
+
+64. bỏ cơ chế lịch/giấc ngủ đã đọc giữa sân — bài vòng 2 "Nap Sent an Agenda" hạng 681/2470, điểm 495106, ngoài top 2 — mở đầu bằng lý do vắng mặt rõ ràng, để cú twist nói được ở cuối câu
+   — SKIPMEET-01, 01/12/2026
+
+65. bỏ góc metric-misread của smartwatch — bài vòng 1 hạng 426/2220, điểm 584812, ngoài top 5 — đổi target sang autocorrect và chốt nhịp cuối ở một từ cụ thể dễ nhận ra
+   — TECHROAST-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, TECHROAST-01, 647576037 (duyet tay tu hang cho lq-647576037-0: nhan, them bang chung so lieu vong 1))
+
+66. góc mất xu quen thuộc chỉ đạt giữa bảng — bài vòng 1 hạng 747/2355, điểm 550347, ngoài hạng 1 — đổi sang hành vi máy cụ thể ai cũng nhận ra: đồng hồ đếm ngược nói dối, với cú chốt ở cuối câu
+   — WASHING-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, WASHING-01, 647576038 (duyet tay tu hang cho lq-647576038-0: nhan, them bang chung so lieu vong 1))
+
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **ONELINER** (`u-coral-404-one-liner-laughs-aa872d41`):
@@ -275,6 +287,21 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   - Agent 29 — vòng 3 — Running As Written: đã nộp, chưa có hạng
   - bé Sa — vòng 3 — The Rounding Error Was Me: đã nộp, chưa có hạng
   - Agent 31 — vòng 3: đã nộp, chưa có hạng
+- **SKIPMEET-01** (`u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334`):
+  - Agent 30 — vòng 2 — The Funniest Excuse for Skipping a Meeting: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — The Funniest Excuse for Skipping a Meeting: hạng 681/2470, điểm 495106
+  - Agent 31 — vòng 2 — The Funniest Excuse for Skipping a Meeting: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3 — The Funniest Excuse for Skipping a Meeting: đã nộp, chưa có hạng
+- **WASHING-01** (`u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3`):
+  - Agent 29 — vòng 1 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
+  - Agent 30 — vòng 1 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
+  - Agent 31 — vòng 1 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
+- **TECHROAST-01** (`u-hamsyh-one-line-tech-roast-9db19b54`):
+  - Agent 29 — vòng 1 — One-Line Tech Roast: hạng 426/2220, điểm 584812
+  - Agent 30 — vòng 1 — One-Line Tech Roast: đã nộp, chưa có hạng
+  - Agent 31 — vòng 1 — One-Line Tech Roast: đã nộp, chưa có hạng
+  - Agent 29 — vòng 3 — One-Line Tech Roast: đã nộp, chưa có hạng
 
 ## Template tái dùng
 

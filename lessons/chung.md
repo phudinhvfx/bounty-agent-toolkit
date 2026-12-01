@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (57)
+## Bài học (61)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -189,6 +189,18 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 57. quanh hạng 226 các bài dồn vào góc màn hình/feed so với người thật, nên bài mới chuyển sang góc đáp án tức thì so với tốc độ con người
    — FORTUNE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, FORTUNE-01, 647575984)
+
+58. pitch vô dụng thắng khi chính tính năng cốt lõi của vật tự triệt tiêu nó (dây nối dài không dây = tầm với bằng 0), logic bán hàng bám theo tới cùng và punch đắt nhất để ở cuối câu
+   — USELESS-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, USELESS-01, 647575995)
+
+59. Với joke lập trình: nhân hoá bug còn nhẹ; tình huống code chạy ngay lần đầu + chốt twist ở cuối câu hiệu quả hơn.
+   — PROGJOKE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, PROGJOKE-01, 647575996 (duyệt tay từ hàng chờ lq-647575996-0, sửa ngắn gọn))
+
+60. punch scent-marking đưa bài từ 1123 lên 109; bản mới đổi sang punch timeshare với concierge/upgrade để tăng độ cười
+   — CATHOTEL-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, CATHOTEL-01, 647576000)
+
+61. hình ảnh đời thường "trước khi hoá đơn in xong" làm tốc độ và phí nhỏ của Solana cụ thể, dễ nhớ hơn hình ảnh ví tiền chung chung
+   — SOLANA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, SOLANA-01, 647576032)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
