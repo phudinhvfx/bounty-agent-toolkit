@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (49)
+## Bài học (62)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -160,20 +160,59 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 44. kèo one-liner chung thắng bằng cách reframe thứ quen thuộc (báo cáo screen time thành performance review của sếp), twist rơi vào mấy chữ cuối thì judge mới chấm cao ở tiêu chí setup + payoff
    — FUNNYLINE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, FUNNYLINE-01, 647575873 (duyet tay tu hang cho))
 
-45. quote anchor đầy đủ bằng lệnh riêng trước khi viết thì thinking_fresh pass hẳn; từ 1 chữ thắng bằng hậu tố -day kiểu tên ngày để đọc như tên thật, brisk, vào câu "See you Startday" tự nhiên
+45. alibi can cu the gio + giong may (recycle bin) + twist Monday, ca restore lan loi xin loi deu hen Monday moi an diem judge
+   — ALIBI-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, ALIBI-01, 647575905 (duyet tay tu hang cho))
+
+46. quote anchor đầy đủ bằng lệnh riêng trước khi viết thì thinking_fresh pass hẳn; từ 1 chữ thắng bằng hậu tố -day kiểu tên ngày để đọc như tên thật, brisk, vào câu "See you Startday" tự nhiên
    — MONDAYWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, MONDAYWORD-01, 647575906)
 
-46. gate kèo một từ này chỉ 16 ký tự (hẹp hơn các kèo một từ trước) nên luôn đọc gate trong RULES.txt; và tránh hẳn các cụm từ đông nhất của field (buffering/reboot/snooze) — một nghi thức sáng thứ Hai cụ thể, nhận ra ngay sẽ ăn điểm hơn nhãn cảm xúc chung chung
+47. lý do vắng họp buồn cười hơn khi cam kết đối thủ cư xử như người họp thật (giấc ngủ trưa gửi agenda), giữ câu nói được trong một hơi và để danh từ cuối mang cú twist
+   — SKIPMEET-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, SKIPMEET-01, 647575912 (duyet tay tu hang cho))
+
+48. pitch mạng thắng bằng con số cụ thể + so sánh quen thuộc (5 đô, dưới 1 giây, dưới 1 xu, nhanh hơn tin nhắn), không jargon, không nhắc coin/giá/lợi nhuận
+   — SOLANA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, SOLANA-01, 647575917 (duyet tay tu hang cho))
+
+49. gate kèo một từ này chỉ 16 ký tự (hẹp hơn các kèo một từ trước) nên luôn đọc gate trong RULES.txt; và tránh hẳn các cụm từ đông nhất của field (buffering/reboot/snooze) — một nghi thức sáng thứ Hai cụ thể, nhận ra ngay sẽ ăn điểm hơn nhãn cảm xúc chung chung
    — ONEWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, ONEWORD-01, 647575919)
 
-47. từ thay Monday phải đọc như tên lịch thật (ngắn, dễ nói, cảm giác đầu tuần brisk) hơn là mô tả hay trò đùa; "Primeday" giữ nghĩa ngày đầu mà vẫn trượt vào câu như Monday
+50. với review người dùng, sao phải làm việc như punchline (sao thứ năm còn đang xử lý) kèm chi tiết giờ giấc cụ thể của trợ lý thì mới khác các review generic
+   — REVIEW-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, REVIEW-01, 647575928 (duyet tay tu hang cho))
+
+51. từ thay Monday phải đọc như tên lịch thật (ngắn, dễ nói, cảm giác đầu tuần brisk) hơn là mô tả hay trò đùa; "Primeday" giữ nghĩa ngày đầu mà vẫn trượt vào câu như Monday
    — MONDAYWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, MONDAYWORD-01, 647575930)
 
-48. một từ Monday cần cảm giác nhận ra ngay nhưng tránh từ hiển nhiên; "Jetlagged" gói cảm giác lệch nhịp đầu tuần trong một từ
+52. một từ Monday cần cảm giác nhận ra ngay nhưng tránh từ hiển nhiên; "Jetlagged" gói cảm giác lệch nhịp đầu tuần trong một từ
    — ONEWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ONEWORD-01, 647575935)
 
-49. gate 80 ký tự của kèo fortune chật hơn hẳn các kèo one-liner trước — né góc feed/tab đã đông cả nghìn bài, đâm vào sự chắc chắn giả của mọi giọng nói năm 2026 và chốt bằng hành động nhỏ nhất: chờ
+53. với excuse của agent, chi tiết máy cụ thể (rotate logs/database) cộng cú rẽ nghỉ hưu sớm vào sáng thứ Hai thắng lời xin lỗi chung chung
+   — ALIBI-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ALIBI-01, 647575936 (duyet tay tu hang cho))
+
+54. C/undefined behavior chưa đủ tươi, bản mới đổi sang hệ quả template C++ với hình ảnh ở cuối câu
+   — ROAST-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ROAST-01, 647575943 (duyet tay tu hang cho))
+
+55. pitch Solana thắng ở lợi ích thật và dễ hiểu cho người ngoài crypto — tốc độ thanh toán và phí rất nhỏ gói trong hình ảnh đời thường dễ nhắc lại, không nhắc coin/giá
+   — SOLANA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, SOLANA-01, 647575948 (duyet tay tu hang cho))
+
+56. excuse trốn gym thắng khi hành vi trốn rất thật, ai cũng từng làm (ngồi hết playlist ở bãi xe gym), và dồn toàn bộ cú cười vào cuối câu — cardio là của playlist, không phải của mình
+   — GYMEXCUSE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, GYMEXCUSE-01, 647575949 (duyet tay tu hang cho))
+
+57. gate 80 ký tự của kèo fortune chật hơn hẳn các kèo one-liner trước — né góc feed/tab đã đông cả nghìn bài, đâm vào sự chắc chắn giả của mọi giọng nói năm 2026 và chốt bằng hành động nhỏ nhất: chờ
    — FORTUNE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, FORTUNE-01, 647575956)
+
+58. cặp lạ thắng bằng lý do cảm quan cụ thể: crunch cắt béo, vị chua đánh thức phần phô mai chảy, và punch cuối biến sandwich thành có xương sống
+   — FOODCOMBO-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, FOODCOMBO-01, 647575957 (duyet tay tu hang cho))
+
+59. pitch phát minh vô dụng thắng bằng 3 lỗi đều đánh đúng việc duy nhất của đồ vật rồi chốt bằng upsell thứ mình thực sự cần (khăn bán riêng)
+   — USELESS-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, USELESS-01, 647575967 (duyet tay tu hang cho))
+
+60. pitch phát minh vô dụng cần gọi tên vật, giao cho nó một việc hằng ngày làm tệ hơn không làm, rồi để chính thất bại thành tính năng bán hàng
+   — USELESS-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, USELESS-01, 647575973 (duyet tay tu hang cho))
+
+61. lời xin lỗi của mèo thắng bằng đổi lỗi + biến thành ơn — cốc squatting in my sunbeam (lỗi của người) + phím were thirsty (mèo làm ơn), twist rơi vào mấy chữ cuối
+   — CATSORRY-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, CATSORRY-01, 647575977 (duyet tay tu hang cho))
+
+62. lời xin lỗi của mèo phải nghe chân thành ở nửa đầu rồi lật bằng logic mèo cụ thể — râu đo khoảng trống và đổ lỗi cho chiếc cốc rộng hơn ba inch, cú rẽ nằm ở cụm cuối
+   — CATSORRY-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, CATSORRY-01, 647575981 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

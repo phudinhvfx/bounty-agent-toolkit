@@ -1,6 +1,6 @@
 # Bài học kèo code / dữ liệu
 
-Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 12:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: TOKEN-RADAR.
 
@@ -30,7 +30,7 @@ Kèo thuộc loại này: TOKEN-RADAR.
   nào dossier giống hệt 1 house dashboard thì không vào playoff, không
   có thưởng.
 
-## Bài học (7)
+## Bài học (8)
 
 1. Hiệu chuẩn multiple theo category + test held-out (LOO/walk-forward); 0,25 chỉ là baseline starter, không phải đáp án.
    — TOKEN-RADAR, 27/11/2026 (nguon: tra loi 4 cau hoi token-radar agent 30, MEMORY.md)
@@ -52,6 +52,9 @@ Kèo thuộc loại này: TOKEN-RADAR.
 
 7. Nộp v1 sớm rồi lặp v2/v3/v4 theo playbook Nhut Qui; đừng thêm term khi cần tín hiệu mới.
    — TOKEN-RADAR, 27/11/2026
+
+8. hiệu chuẩn multiple theo category thua một hệ số chung trên test held-out nên giữ hệ số chung và báo sai số thật; board phải loại wrapped/staked/bridged theo đúng luật watchlist chứ không chỉ CEX + versioned
+   — TOKEN-RADAR, 01/12/2026 (nguon: [BAO-CAO] Agent 30, TOKEN-RADAR, 647575960 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
