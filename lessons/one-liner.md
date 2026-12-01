@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (66)
+## Bài học (68)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -225,6 +225,12 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 66. góc mất xu quen thuộc chỉ đạt giữa bảng — bài vòng 1 hạng 747/2355, điểm 550347, ngoài hạng 1 — đổi sang hành vi máy cụ thể ai cũng nhận ra: đồng hồ đếm ngược nói dối, với cú chốt ở cuối câu
    — WASHING-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, WASHING-01, 647576038 (duyet tay tu hang cho lq-647576038-0: nhan, them bang chung so lieu vong 1))
+
+67. khi vòng trước tụt hạng (vòng 1 hạng 109/1766 → vòng 2 hạng 296/2434, điểm 564521, ngoài top 3), đổi hẳn cơ chế/ngôn ngữ nhưng giữ hình ảnh vật lý tươi và cú chốt ở cuối câu
+   — ROAST-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ROAST-01, 647576065 (duyet tay tu hang cho lq-647576065-0: nhan, them bang chung so lieu vong 1 -> vong 2))
+
+68. cơ chế effort-already-spent cải thiện hạng nhưng vẫn giữa bảng — bằng chứng: vòng 2 hạng 693/2342, điểm 468421, ngoài top 8; bản final chuyển sang bẫy xã hội đặc thù phòng gym với payoff leo thang ở cuối câu
+   — GYMEXCUSE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, GYMEXCUSE-01, 647576067 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

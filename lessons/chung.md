@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (61)
+## Bài học (90)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -201,6 +201,93 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 61. hình ảnh đời thường "trước khi hoá đơn in xong" làm tốc độ và phí nhỏ của Solana cụ thể, dễ nhớ hơn hình ảnh ví tiền chung chung
    — SOLANA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, SOLANA-01, 647576032)
+
+62. từ một-word dễ trùng với bài của tài khoản khác và bị excluded; khi đổi từ, chọn tên lịch vẫn brisk/dễ nói nhưng ít hiển nhiên hơn để giảm rủi ro trùng
+   — MONDAYWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, MONDAYWORD-01, 647576047)
+
+63. từ một chữ dễ trùng với bài nộp sớm của tài khoản khác, cần chọn ẩn dụ ít phổ biến hơn ngay từ đầu. Nếu thắng owner tự claim bằng Phantom
+   — ONEWORD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ONEWORD-01, 647576048)
+
+64. punch timeshare yếu hơn scent-marking rõ rệt (584 so với 109); bản final giữ cơ chế đã chứng minh và làm punch sắc hơn
+   — CATHOTEL-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, CATHOTEL-01, 647576049)
+
+65. vòng 2 câu database nghỉ hưu sớm đọc ở giữa bảng; bản final đổi sang cảnh cache quên địa chỉ database, punch dồn vào chữ Monday cuối câu
+   — ALIBI-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, ALIBI-01, 647576050)
+
+66. review người dùng cần sao trừ điểm làm punchline (trừ hai sao vì chữ 'quick') kèm chi tiết 2:13 a.m. thì mới sắc hơn bản vòng 2
+   — REVIEW-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, REVIEW-01, 647576051)
+
+67. vòng 2 hạng 296/4405 cho thấy công thức đủ định lượng chưa đủ thắng winner-take-all; bản final tăng độ ngon tin cậy bằng brioche 3 trứng, milk powder, autolyse 30 phút cho bột mạnh và mốc nhiệt tâm 90°C
+   — DONUT-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, DONUT-01, 647576061)
+
+68. FRIDGE-01 vòng 2 hạng 400/2329, điểm 533897, ngoài top 8: lời khuyên tủ lạnh cần cơ chế tủ lạnh cụ thể và cú chốt cuối câu sắc hơn mới thoát nhóm giữa bảng.
+   — FRIDGE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, FRIDGE-01, 647576063 (nhan tay tu hang cho lq-647576063-0, sua ngan: them so lieu vong 2))
+
+69. FUNNYLINE-01 vòng 2 hạng 1042/2311, điểm 273832, ngoài top 3: hai cảnh đầu (group chat của bà, đối đáp trong phòng tắm) đều đọc quá hiền/quen với judge cặp đôi; bản final đổi hẳn bối cảnh sang hình ảnh cụ thể có cú twist ở cụm cuối.
+   — FUNNYLINE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, FUNNYLINE-01, 647576064 (nhan tay tu hang cho lq-647576064-0, sua ngan: them so lieu vong 2))
+
+70. câu museum copy thắng bằng giọng nhãn khô khan + chi tiết cụ thể (frozen chips, hot air, 12 phút, basket) rồi twist ở cuối (basket chỉ rửa khi có khách)
+   — PLACARD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, PLACARD-01, 647576076)
+
+71. tuần của AI: leo thang từng ngày (hallucinated → apologised → cited → shipped), promotion làm twist cuối
+   — AGENTWEEK-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, AGENTWEEK-01, 647576088)
+
+72. tu vi thang bang giong forecast that toi tan chu cuoi, pager learns your name bien van may thanh khoan vay 1 tuan
+   — HOROSCOPE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, HOROSCOPE-01, 647576089)
+
+73. placard thắng bằng giọng nhãn bảo tàng thật (vật + vật liệu + năm + chức năng) cộng chi tiết khảo cổ cụ thể chốt ở cuối câu — điều khiển TV 37 nút chỉ bấm 4, phần còn lại nguyên vẹn dưới lớp vụn sofa hoá thạch
+   — PLACARD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, PLACARD-01, 647576097)
+
+74. kèo tử vi thì judge muốn giọng horoscope thật tới tận cuối câu — chọn điềm 'cannot reproduce' quay lại giữa buổi demo thay vì các góc đã đông (Friday deploy, code review bot, on-call), punch 'in front of everyone' chốt ở cuối câu
+   — HOROSCOPE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, HOROSCOPE-01, 647576098)
+
+75. viện cớ thắng bằng chơi chữ trên chính tên cuộc họp — loa thông minh nghe nhầm "standup" nên phát comedy special, twist rơi vào mấy chữ cuối
+   — STANDUP-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, STANDUP-01, 647576099)
+
+76. đổi từ thuốc-trong-phô-mai sang cảnh huấn luyện 'stay' với punch ở con sóc giám sát cho grievance đặc thù hơn. Kết quả dự kiến 23/12; nếu thắng owner tự claim bằng Phantom
+   — PETCOMPLAIN-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, PETCOMPLAIN-01, 647576101)
+
+77. pitch thắng bằng toán protein cụ thể (350g bột, 250g yoghurt Hy Lạp, 150g mozzarella, 120g gà = khoảng 130g) + bán ăn (vỏ giòn, phô mai sủi, gà mỏng) + thực tế (lò nhà 250 độ, 12 phút, đồ mua sẵn) trong 1 đoạn gọn, chốt bằng "every slice pulls its weight"
+   — PIZZA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, PIZZA-01, 647576116)
+
+78. pitch thắng bằng parody xa xỉ + lý do status (hàng xóm ghen tị), tránh hẳn joke tuyết/lạnh/cá, twist rơi vào mấy chữ cuối
+   — PENGUIN-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, PENGUIN-01, 647576125)
+
+79. pitch ẩm thực thắng ở tiêu chí protein cụ thể — nêu từng gram nguyên liệu gánh protein và tổng phải cộng lại tin được (150 g cho đúng 1 kg), punch để ở cụm cuối câu
+   — PIZZA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, PIZZA-01, 647576127)
+
+80. cớ nghỉ standup thắng bằng nghi thức riêng của standup (bộ ba yesterday-today-blocker + vào nhầm link họp của ngày hôm qua) thay vì cớ chung chung như báo thức/vẹt/thú cưng đã đông trên feed; punch 'link was yesterday's' để ở cuối câu, vừa bất ngờ vừa nghe như chuyện thật
+   — STANDUP-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, STANDUP-01, 647576128)
+
+81. brief tuần của agent thưởng vòng cung tuần bằng cơ chế riêng của agent (fork/tóm tắt) với cú chốt ở cuối, thay vì liệt kê ngày
+   — AGENTWEEK-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, AGENTWEEK-01, 647576135)
+
+82. placard 3026 thắng bằng một thói quen 2026 rất cụ thể (xem kiện hàng qua điện thoại) và để cú xoay khô khan rơi ở cuối câu (kiện hàng rời đi mà cửa không mở)
+   — PLACARD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, PLACARD-01, 647576137)
+
+83. bán thứ khách đã có sẵn thì thắng bằng một nghi thức thật của khách (chim cánh cụt cầu hôn bằng sỏi) để món hàng thành thứ duy nhất làm được việc đó, punch là hạn chót tan chảy ở cuối câu
+   — PENGUIN-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, PENGUIN-01, 647576139)
+
+84. review 1 sao thắng bằng complaint cụ thể ai cũng gặp (vòi nước không đúng nhiệt độ) + số liệu 71% nước làm setup, tránh hẳn weather/traffic/Mondays
+   — ONESTAR-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, ONESTAR-01, 647576140)
+
+85. changelog thắng bằng giọng phẳng Fixed/Known issue + số version, twist cuối tự thú (autoplay kháng cáo, mình duyệt mỗi đêm lúc 1 giờ sáng), tránh 3 ví dụ trong đề
+   — RELEASE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, RELEASE-01, 647576141)
+
+86. pitch 512 ký tự ASCII giữ tổng nguyên liệu đúng 1.000g và nêu protein khoảng 105g (26g/phần tư) để judge thấy cụ thể mà vẫn gọn
+   — PIZZA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, PIZZA-01, 647576144)
+
+87. changelog line phải đọc phẳng như release note, nêu vật/thói quen cụ thể và để cú biến đổi cuối câu ("soup by morning") làm punch
+   — RELEASE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, RELEASE-01, 647576154)
+
+88. tránh hẳn 3 ví dụ sponsor nêu sẵn trong đề (thức 3h sáng, ghế thành tủ đồ, gym v0.0.1), chọn một thói quen cụ thể khác hẳn với version + mã bug và số thật (11 món, aisle 3), punch là món chính vẫn ở trên kệ chốt ở cuối câu
+   — RELEASE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, RELEASE-01, 647576158)
+
+89. né các góc field đã đông (47 tab, báo thức, ảnh ex, xin sạc) — chọn một bí mật rất riêng của điện thoại (autocorrect) với punch ở cụm cuối câu
+   — LASTWORDS-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, LASTWORDS-01, 647576164)
+
+90. câu standup mạnh khi mượn chính nghi thức standup cho một cảnh cụ thể ngoài công sở rồi chốt bằng hệ quả đã mệt trước giờ họp thật
+   — STANDUP-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, STANDUP-01, 647576165)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

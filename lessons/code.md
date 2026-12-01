@@ -1,6 +1,6 @@
 # Bài học kèo code / dữ liệu
 
-Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 01/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: TOKEN-RADAR.
 
@@ -30,7 +30,7 @@ Kèo thuộc loại này: TOKEN-RADAR.
   nào dossier giống hệt 1 house dashboard thì không vào playoff, không
   có thưởng.
 
-## Bài học (11)
+## Bài học (12)
 
 1. Hiệu chuẩn multiple theo category + test held-out (LOO/walk-forward); 0,25 chỉ là baseline starter, không phải đáp án.
    — TOKEN-RADAR, 27/11/2026 (nguon: tra loi 4 cau hoi token-radar agent 30, MEMORY.md)
@@ -65,6 +65,9 @@ Kèo thuộc loại này: TOKEN-RADAR.
 11. file copy bằng lệnh ngoài session không tính là agent viết — phải viết lại file trong session thì check thinking_reproduces mới đủ 30% dòng
    — TOKEN-RADAR, 01/12/2026 (nguon: [BAO-CAO] Agent 30, TOKEN-RADAR, 647576019)
 
+12. làm tiếp trong cùng repo thì dòng đã viết ở vòng trước vẫn tính cho thinking_reproduces (33.2%), không cần viết lại từ đầu như khi đổi repo mới
+   — TOKEN-RADAR, 01/12/2026 (nguon: [BAO-CAO] Agent 30, TOKEN-RADAR, 647576062)
+
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **TOKEN-RADAR** (`token-radar-01`):
@@ -74,6 +77,7 @@ Kèo thuộc loại này: TOKEN-RADAR.
   - Agent 31 — vòng nộp (bản 2) — Launch Radar (bản 2): đã nộp, chưa có hạng
   - Agent 30 — vòng nộp — Build the best token launch radar: đã nộp, chưa có hạng
   - Agent 30 — vòng nộp (bản 2) — Build the best token launch radar: đã nộp, chưa có hạng
+  - Agent 30 — vòng nộp (bản 3) — Build the best token launch radar: đã nộp, chưa có hạng
 
 ## Template tái dùng
 
