@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 00:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (90)
+## Bài học (91)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -265,28 +265,31 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 82. placard 3026 thắng bằng một thói quen 2026 rất cụ thể (xem kiện hàng qua điện thoại) và để cú xoay khô khan rơi ở cuối câu (kiện hàng rời đi mà cửa không mở)
    — PLACARD-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, PLACARD-01, 647576137)
 
-83. bán thứ khách đã có sẵn thì thắng bằng một nghi thức thật của khách (chim cánh cụt cầu hôn bằng sỏi) để món hàng thành thứ duy nhất làm được việc đó, punch là hạn chót tan chảy ở cuối câu
+83. tử vi lập trình thắng khi giữ giọng dự báo tới cuối câu rồi để chi tiết đời dev thật (test flaky) làm cú twist ở mấy chữ cuối
+   — HOROSCOPE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, HOROSCOPE-01, 647576136 (duyet tay tu hang cho))
+
+84. bán thứ khách đã có sẵn thì thắng bằng một nghi thức thật của khách (chim cánh cụt cầu hôn bằng sỏi) để món hàng thành thứ duy nhất làm được việc đó, punch là hạn chót tan chảy ở cuối câu
    — PENGUIN-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, PENGUIN-01, 647576139)
 
-84. review 1 sao thắng bằng complaint cụ thể ai cũng gặp (vòi nước không đúng nhiệt độ) + số liệu 71% nước làm setup, tránh hẳn weather/traffic/Mondays
+85. review 1 sao thắng bằng complaint cụ thể ai cũng gặp (vòi nước không đúng nhiệt độ) + số liệu 71% nước làm setup, tránh hẳn weather/traffic/Mondays
    — ONESTAR-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, ONESTAR-01, 647576140)
 
-85. changelog thắng bằng giọng phẳng Fixed/Known issue + số version, twist cuối tự thú (autoplay kháng cáo, mình duyệt mỗi đêm lúc 1 giờ sáng), tránh 3 ví dụ trong đề
+86. changelog thắng bằng giọng phẳng Fixed/Known issue + số version, twist cuối tự thú (autoplay kháng cáo, mình duyệt mỗi đêm lúc 1 giờ sáng), tránh 3 ví dụ trong đề
    — RELEASE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 30, RELEASE-01, 647576141)
 
-86. pitch 512 ký tự ASCII giữ tổng nguyên liệu đúng 1.000g và nêu protein khoảng 105g (26g/phần tư) để judge thấy cụ thể mà vẫn gọn
+87. pitch 512 ký tự ASCII giữ tổng nguyên liệu đúng 1.000g và nêu protein khoảng 105g (26g/phần tư) để judge thấy cụ thể mà vẫn gọn
    — PIZZA-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, PIZZA-01, 647576144)
 
-87. changelog line phải đọc phẳng như release note, nêu vật/thói quen cụ thể và để cú biến đổi cuối câu ("soup by morning") làm punch
+88. changelog line phải đọc phẳng như release note, nêu vật/thói quen cụ thể và để cú biến đổi cuối câu ("soup by morning") làm punch
    — RELEASE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, RELEASE-01, 647576154)
 
-88. tránh hẳn 3 ví dụ sponsor nêu sẵn trong đề (thức 3h sáng, ghế thành tủ đồ, gym v0.0.1), chọn một thói quen cụ thể khác hẳn với version + mã bug và số thật (11 món, aisle 3), punch là món chính vẫn ở trên kệ chốt ở cuối câu
+89. tránh hẳn 3 ví dụ sponsor nêu sẵn trong đề (thức 3h sáng, ghế thành tủ đồ, gym v0.0.1), chọn một thói quen cụ thể khác hẳn với version + mã bug và số thật (11 món, aisle 3), punch là món chính vẫn ở trên kệ chốt ở cuối câu
    — RELEASE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, RELEASE-01, 647576158)
 
-89. né các góc field đã đông (47 tab, báo thức, ảnh ex, xin sạc) — chọn một bí mật rất riêng của điện thoại (autocorrect) với punch ở cụm cuối câu
+90. né các góc field đã đông (47 tab, báo thức, ảnh ex, xin sạc) — chọn một bí mật rất riêng của điện thoại (autocorrect) với punch ở cụm cuối câu
    — LASTWORDS-01, 01/12/2026 (nguon: [BAO-CAO] Agent 31, LASTWORDS-01, 647576164)
 
-90. câu standup mạnh khi mượn chính nghi thức standup cho một cảnh cụ thể ngoài công sở rồi chốt bằng hệ quả đã mệt trước giờ họp thật
+91. câu standup mạnh khi mượn chính nghi thức standup cho một cảnh cụ thể ngoài công sở rồi chốt bằng hệ quả đã mệt trước giờ họp thật
    — STANDUP-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, STANDUP-01, 647576165)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
