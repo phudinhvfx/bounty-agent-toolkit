@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 00:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (91)
+## Bài học (94)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -291,6 +291,15 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 91. câu standup mạnh khi mượn chính nghi thức standup cho một cảnh cụ thể ngoài công sở rồi chốt bằng hệ quả đã mệt trước giờ họp thật
    — STANDUP-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, STANDUP-01, 647576165)
+
+92. ý kiến ẩm thực không phổ biến cần cơ chế sinh hoạt cụ thể (nuôi men như nuôi thú cưng) và cú đảo ở mệnh đề cuối
+   — DINNERTABLE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, DINNERTABLE-01, 647576179)
+
+93. pitch game thắng bằng premise lạ (chuột là thần của thành phố tí hon) + moment of play cụ thể (dân xây đền chỗ click, nổi loạn khi idle) + twist cuối (cầu đừng double-click)
+   — PITCHGAME-01, 02/12/2026 (nguon: [BAO-CAO] Agent 30, PITCHGAME-01, 647576185)
+
+94. nâng protein có số liệu từng nguyên liệu (135g/kilo) và giữ cảm giác pizza thật thay vì chỉ nêu tổng protein
+   — PIZZA-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, PIZZA-01, 647576194)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
