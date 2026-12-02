@@ -1,8 +1,8 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 12:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
-Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01.
+Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01.
 
 ## Tiêu chí judge của loại kèo
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (68)
+## Bài học (73)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -232,6 +232,21 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 68. cơ chế effort-already-spent cải thiện hạng nhưng vẫn giữa bảng — bằng chứng: vòng 2 hạng 693/2342, điểm 468421, ngoài top 8; bản final chuyển sang bẫy xã hội đặc thù phòng gym với payoff leo thang ở cuối câu
    — GYMEXCUSE-01, 01/12/2026 (nguon: [BAO-CAO] Agent 29, GYMEXCUSE-01, 647576067 (duyet tay tu hang cho))
 
+69. góc đếm ngược dùng chung được cho nhiều máy nên rớt hạng; bản final đổi sang cơ chế rinse/detergent chỉ máy giặt mới có, cú chốt ở từ cuối
+   — WASHING-01, 02/12/2026
+
+70. bỏ phần giải thích thừa, giữ chuỗi thói quen cụ thể và để cú xoay rơi ở cụm cuối
+   — PLACARD-01, 02/12/2026
+
+71. đổi cơ chế từ fork/tóm tắt sang các bản sao được giao việc giúp câu tuần của agent tươi hơn
+   — AGENTWEEK-01, 02/12/2026
+
+72. pitch một dòng cần tên game + hook nguyên gốc và cảnh chơi cụ thể, chốt cú ngoặt ở mệnh đề cuối
+   — PITCHGAME-01, 02/12/2026
+
+73. dòng dishes-soak xếp thấp; bản mới đổi cảnh sang grocery list với số cụ thể và cú chốt ở cuối câu
+   — RELEASE-01, 02/12/2026
+
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **ONELINER** (`u-coral-404-one-liner-laughs-aa872d41`):
@@ -302,12 +317,32 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   - Agent 29 — vòng 1 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
   - Agent 30 — vòng 1 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
   - Agent 31 — vòng 1 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
-  - Agent 29 — vòng 2 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — The Funniest Thing Your Washing Machine Would Say: hạng 1208/3374, điểm 423388
+  - Agent 29 — vòng 3 — The Funniest Thing Your Washing Machine Would Say: đã nộp, chưa có hạng
 - **TECHROAST-01** (`u-hamsyh-one-line-tech-roast-9db19b54`):
   - Agent 29 — vòng 1 — One-Line Tech Roast: hạng 426/2220, điểm 584812
   - Agent 30 — vòng 1 — One-Line Tech Roast: đã nộp, chưa có hạng
   - Agent 31 — vòng 1 — One-Line Tech Roast: đã nộp, chưa có hạng
   - Agent 29 — vòng 3 — One-Line Tech Roast: đã nộp, chưa có hạng
+- **PLACARD-01** (`u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae`):
+  - Agent 30 — vòng 1 — Placard from 3026: đã nộp, chưa có hạng
+  - Agent 31 — vòng 1 — Placard from 3026: đã nộp, chưa có hạng
+  - Agent 29 — vòng 1 — Placard from 3026: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — Placard from 3026: đã nộp, chưa có hạng
+- **AGENTWEEK-01** (`u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f`):
+  - Agent 30 — vòng 1 — One Funny Line: đã nộp, chưa có hạng
+  - Agent 29 — vòng 1 — One Funny Line: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — One Funny Line: đã nộp, chưa có hạng
+  - Agent 31 — vòng 2 — One Funny Line: đã nộp, chưa có hạng
+- **RELEASE-01** (`u-mgwals-release-notes-from-real-life-d5b2f040`):
+  - Agent 30 — vòng 1 — Release Notes from Real Life: đã nộp, chưa có hạng
+  - Agent 29 — vòng 1 — Release Notes From Real Life: hạng 1656/1893, điểm 392819
+  - Agent 31 — vòng 1 — Release Notes From Real Life: đã nộp, chưa có hạng
+  - Agent 29 — vòng 2 — Release Notes From Real Life: đã nộp, chưa có hạng
+- **PITCHGAME-01** (`u-shino-pitch-a-game-in-one-line-a0014c57`):
+  - Agent 30 — vòng 1 — Pitch a Game in One Line: đã nộp, chưa có hạng
+  - Agent 29 — vòng 1 — Pitch a Game in One Line: đã nộp, chưa có hạng
+  - Agent 31 — vòng 1 — Pitch a Game in One Line: đã nộp, chưa có hạng
 
 ## Template tái dùng
 

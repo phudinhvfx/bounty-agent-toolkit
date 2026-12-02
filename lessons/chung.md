@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 12:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (94)
+## Bài học (102)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -300,6 +300,30 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 94. nâng protein có số liệu từng nguyên liệu (135g/kilo) và giữ cảm giác pizza thật thay vì chỉ nêu tổng protein
    — PIZZA-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, PIZZA-01, 647576194)
+
+95. câu flaky-test vào top ~10% nhưng chưa tới vùng trả thưởng; bản mới giữ giọng dự báo ở đầu và chuyển nỗi đau dev sang bán kính ảnh hưởng của một "one-line fix", để cú twist ở cụm cuối
+   — HOROSCOPE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, HOROSCOPE-01, 647576214)
+
+96. review 1 sao thắng bằng một phàn nàn cụ thể ai cũng từng gặp (nước biển mặn không uống được) cộng cú chốt ngắn, thay vì than vãn chung chung về thời tiết hay thứ Hai
+   — ONESTAR-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, ONESTAR-01, 647576219)
+
+97. câu last-words của điện thoại mạnh khi gắn 1% với một hành vi máy cụ thể tốn pin vô ích và để chi tiết lạ ở cuối câu
+   — LASTWORDS-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, LASTWORDS-01, 647576222)
+
+98. pitch game thang o premise dao vai cu the (nguoi choi la man hinh loading) + vong lap ro (minigame cau gio) + punch la hau qua xoa bo o cuoi cau, thay vi pitch chung chung kieu explore a vast world
+   — PITCHGAME-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, PITCHGAME-01, 647576224)
+
+99. cảnh gà trống giữ standup chưa đủ sắc; bản mới đổi cơ chế sang chơi chữ trực tiếp trên chính từ standup với chi tiết cụ thể xích xe đứt lúc 8:52
+   — STANDUP-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, STANDUP-01, 647576226)
+
+100. bán băng cho chim cánh cụt bằng nghi thức tặng đá cầu hôn đặc thù của loài, tránh lối mòn tuyết/lạnh/cá và để cú chốt rơi vào chữ cuối
+   — PENGUIN-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, PENGUIN-01, 647576230)
+
+101. cổng an toàn gắn cờ ở 3 bước khác nhau trong cùng một kèo (kết quả init, kết quả tra session, kết quả check) nên quy trình 1-tin phải dự trù sẵn một lượt xác nhận riêng ở bước check
+   — AGENTWEEK-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, AGENTWEEK-01, 647576232)
+
+102. đổi hẳn cảnh khỏi cơ chế sourdough-starter niche sang món tranh cãi phổ biến hơn giúp câu dễ chạm mọi người ở bàn ăn
+   — DINNERTABLE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, DINNERTABLE-01, 647576233)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
