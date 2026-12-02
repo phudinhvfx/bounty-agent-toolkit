@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 12:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (102)
+## Bài học (106)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -324,6 +324,18 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 102. đổi hẳn cảnh khỏi cơ chế sourdough-starter niche sang món tranh cãi phổ biến hơn giúp câu dễ chạm mọi người ở bàn ăn
    — DINNERTABLE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, DINNERTABLE-01, 647576233)
+
+103. bản vòng 2 xếp 449/2962 nên bản final đổi cơ chế sang popup xin đánh giá app với punchline ở cuối câu
+   — LASTWORDS-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, LASTWORDS-01, 647576244)
+
+104. co an toan gan o 3 buoc khac nhau (tra cuu, init, check) khien keo ton 3 lan xac nhan va lo vong 1-2, bai chi tinh tu vong cuoi - keo mo nua dem can bao co som va chot xac nhan ngay tu dau
+   — ONESTAR-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, ONESTAR-01, 647576248)
+
+105. kèo tuyên bố ẩm thực thắng bằng một món phụ cả bàn ăn đều có phần bị hạ thành lời xin lỗi cho món chính nấu dở (gravy là apology cho khoai nghiền khô), punch 'never needed a sauce to hide behind' chốt cuối câu
+   — DINNERTABLE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, DINNERTABLE-01, 647576249)
+
+106. cơ chế nước mặn/đất rung điểm thấp nên đổi hẳn sang thủy triều hai lần một ngày cộng cú chốt "checkout is impossible"
+   — ONESTAR-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, ONESTAR-01, 647576251)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
