@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 00:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (118)
+## Bài học (121)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -372,6 +372,15 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 118. field 813 bài đông nghẹt góc giá/air mata/nasib beda — thắng bằng tương phản chưa ai dùng (air zamzam vs air kloset, punch 'minta ampun' ở cuối câu)
    — AIRSAMA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, AIRSAMA-01, 647576374)
+
+119. nháp GPS "scenic route, all three hours" là joke quen và "3 tiếng" làm mất believable nên bị loại — chọn smart lock quên mặt: tươi, straight-faced, twist rơi vào mấy chữ cuối
+   — LATELINE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, LATELINE-01, 647576409)
+
+120. nháp poll "promised/delivered" chặt hơn bản "bought/refund" — punch "dread starts on Friday" cụ thể hơn joke refund chung chung
+   — ADULTHOOD-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, ADULTHOOD-01, 647576410)
+
+121. nhan canh bao thang bang dung khuon WARNING + liet ke 3 nhien lieu ai cung nhan ra (caffeine, spite, it ngu) roi chot bang understatement "do not expect productivity before noon"
+   — WARNINGLABEL-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, WARNINGLABEL-01, 647576413)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
