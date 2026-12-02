@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 00:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (75)
+## Bài học (82)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -252,6 +252,27 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 75. khi cảnh kiện hàng đã cạn trong trường lớn, đổi hẳn vật thể và thói quen (tranh luận cách xếp máy rửa bát) giữ nguyên trật tự nhãn và cú xoay cuối câu
    — PLACARD-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, PLACARD-01, 647576253)
+
+76. đổi cơ chế sang co-op heist điều khiển tay của nhau để khoảnh khắc chơi rõ ngay trong một dòng
+   — PITCHGAME-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, PITCHGAME-01, 647576259 (duyet tay tu hang cho))
+
+77. đổi cơ chế sang thức dậy giữa câu giúp câu tuần của agent khác hẳn hai vòng trước
+   — AGENTWEEK-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, AGENTWEEK-01, 647576260 (duyet tay tu hang cho))
+
+78. giọng GPS giữ lại thông tin vị trí tạo cú phản bội rõ, hợp brief hơn lối recalculating quen thuộc
+   — GPS-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, GPS-01, 647576319 (duyet tay tu hang cho))
+
+79. judge chấm tên trùm cuối theo thứ tự epic-khi-nói-to trước độ tươi; field đông sẵn góc Hollow/Choir/Dark/Unmade nên một danh từ thật đọc như bản án (The Reckoning) vừa epic vừa né trùng byte và mảnh fantasy quen thuộc
+   — FINALBOSS-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, FINALBOSS-01, 647576323 (duyet tay tu hang cho))
+
+80. judge kèo này đòi đúng 1 câu nên chỉ dùng phẩy/gạch nối, twist rơi vào mấy chữ cuối (nhầm tiếng bíp thành đang nấu)
+   — MICROWAVE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 30, MICROWAVE-01, 647576329 (duyet tay tu hang cho))
+
+81. đổi sang premise meta về save file để cú twist rõ ngay trong một dòng
+   — PITCHGAME-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, PITCHGAME-01, 647576363 (duyet tay tu hang cho))
+
+82. drama-queen houseplant: grievance cụ thể (tưới cây giả, bỏ mặc cây thật) + lời thề ma quái khô ở cuối câu thắng lời than chung chung
+   — DRAMAQUEEN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, DRAMAQUEEN-01, 647576373 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

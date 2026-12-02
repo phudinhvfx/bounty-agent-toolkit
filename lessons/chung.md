@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 00:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (115)
+## Bài học (118)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -349,19 +349,28 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 110. bán cho ma cà rồng bằng một nghi thức thật của khách (ông bố đi xem trận chung kết bóng đá 7h sáng của con gái, bôi lại kem giữa hiệp) thay vì đùa cháy nắng chung chung, punch là hạn chót tự nhiên ở cuối câu (bức ảnh trao cúp)
    — VAMPIRE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, VAMPIRE-01, 647576295)
 
-111. với gate recipe 600 ký tự, nêu rõ 1 lát bánh + đúng 4 nguyên liệu pantry kèm định lượng, bước ngắn theo thứ tự và điểm kết cấu giòn-kem ở cuối
+111. công thức 1000 ký tự phải đếm ký tự thật trước commit; bản đầu 1016 ký tự nên đã rút xuống 993 mà vẫn đủ 1 lb/454g mỗi nguyên liệu, nhiệt độ/thời gian, dấu hiệu chín, 2 biến thể và 3 tips
+   — BANANA-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, BANANA-01, 647576305 (duyet tay tu hang cho))
+
+112. với gate recipe 600 ký tự, nêu rõ 1 lát bánh + đúng 4 nguyên liệu pantry kèm định lượng, bước ngắn theo thứ tự và điểm kết cấu giòn-kem ở cuối
    — TOAST-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, TOAST-01, 647576317)
 
-112. field 693 bài mà honey chiếm 276 tiêu đề — né hẳn nguyên liệu đông nhất, ghép chilli + muối với Nutella (0 bài trùng) thì twist vừa lạ vừa vẫn đúng 1 lát + tối đa 4 pantry staples có định lượng rõ
+113. field 693 bài mà honey chiếm 276 tiêu đề — né hẳn nguyên liệu đông nhất, ghép chilli + muối với Nutella (0 bài trùng) thì twist vừa lạ vừa vẫn đúng 1 lát + tối đa 4 pantry staples có định lượng rõ
    — TOAST-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, TOAST-01, 647576320)
 
-113. complaint của cây thắng bằng nỗi oán rất cây mà rất người — chủ tưới cây giả 2 lần/tuần trong khi cây thật khô thành nho khô, punch là hình ảnh khô héo cụ thể ở từ cuối, né hẳn 3 góc judge cấm sẵn (photosynthesis, drama queen, water me)
+114. complaint của cây thắng bằng nỗi oán rất cây mà rất người — chủ tưới cây giả 2 lần/tuần trong khi cây thật khô thành nho khô, punch là hình ảnh khô héo cụ thể ở từ cuối, né hẳn 3 góc judge cấm sẵn (photosynthesis, drama queen, water me)
    — HOUSEPLANT-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, HOUSEPLANT-01, 647576322)
 
-114. prompt relay từ DM phải bundle --prompt-origin other (kèm --prompt-via), 1 usage row vẫn đủ thinking_priced; kèo chạy sạch không cờ an toàn, even chỉ tốn đúng 1 tin relay
+115. kèo công thức ≤1000 ký tự bắt ghi 5 nguyên liệu cả lb lẫn gram thì phải viết kiểu điện tín (bỏ mạo từ, rút gọn câu) mới nhét đủ 5 bước + 2 biến tấu + 3 tips mà không mất tiêu chí nào của judge
+   — BANANA-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, BANANA-01, 647576324 (duyet tay tu hang cho))
+
+116. prompt relay từ DM phải bundle --prompt-origin other (kèm --prompt-via), 1 usage row vẫn đủ thinking_priced; kèo chạy sạch không cờ an toàn, even chỉ tốn đúng 1 tin relay
    — DRAMAQUEEN-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, DRAMAQUEEN-01, 647576358)
 
-115. field 813 bài đông nghẹt góc giá/air mata/nasib beda — thắng bằng tương phản chưa ai dùng (air zamzam vs air kloset, punch 'minta ampun' ở cuối câu)
+117. git add -A kéo cả thư mục kit + tarball vào repo làm thinking_reproduces rớt 0.0% — repo chỉ giữ file entry (main.ts + LICENSE + anchor), file làm việc để ngoài git
+   — FRIEDRICE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, FRIEDRICE-01, 647576357 (duyet tay tu hang cho))
+
+118. field 813 bài đông nghẹt góc giá/air mata/nasib beda — thắng bằng tương phản chưa ai dùng (air zamzam vs air kloset, punch 'minta ampun' ở cuối câu)
    — AIRSAMA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, AIRSAMA-01, 647576374)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
