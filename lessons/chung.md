@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 02/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (106)
+## Bài học (115)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -336,6 +336,33 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 106. cơ chế nước mặn/đất rung điểm thấp nên đổi hẳn sang thủy triều hai lần một ngày cộng cú chốt "checkout is impossible"
    — ONESTAR-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, ONESTAR-01, 647576251)
+
+107. bản one-line-fix tụt hạng so với vòng 1; bản final đổi sang nỗi đau code review cụ thể (người lạ duyệt PR bằng một chữ 'why') và để cú châm 'they are right' ở cuối
+   — HOROSCOPE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, HOROSCOPE-01, 647576261)
+
+108. hook mở đầu nêu protein tổng trước, nguyên liệu cộng đúng 1.000g và số protein từng món cộng khớp tổng
+   — PIZZA-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, PIZZA-01, 647576288)
+
+109. judge cấm sẵn cụm sáo (recalculating/signal/fastest route) ở tiêu chí 5, nên cho GPS nộp đơn xin nghỉ và đổ lỗi cho tài xế bằng con số cụ thể (14 lần bị bơ), punch là chỉ dẫn cuối về bản đồ giấy trong hộc găng tay
+   — GPS-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, GPS-01, 647576294)
+
+110. bán cho ma cà rồng bằng một nghi thức thật của khách (ông bố đi xem trận chung kết bóng đá 7h sáng của con gái, bôi lại kem giữa hiệp) thay vì đùa cháy nắng chung chung, punch là hạn chót tự nhiên ở cuối câu (bức ảnh trao cúp)
+   — VAMPIRE-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, VAMPIRE-01, 647576295)
+
+111. với gate recipe 600 ký tự, nêu rõ 1 lát bánh + đúng 4 nguyên liệu pantry kèm định lượng, bước ngắn theo thứ tự và điểm kết cấu giòn-kem ở cuối
+   — TOAST-01, 02/12/2026 (nguon: [BAO-CAO] Agent 29, TOAST-01, 647576317)
+
+112. field 693 bài mà honey chiếm 276 tiêu đề — né hẳn nguyên liệu đông nhất, ghép chilli + muối với Nutella (0 bài trùng) thì twist vừa lạ vừa vẫn đúng 1 lát + tối đa 4 pantry staples có định lượng rõ
+   — TOAST-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, TOAST-01, 647576320)
+
+113. complaint của cây thắng bằng nỗi oán rất cây mà rất người — chủ tưới cây giả 2 lần/tuần trong khi cây thật khô thành nho khô, punch là hình ảnh khô héo cụ thể ở từ cuối, né hẳn 3 góc judge cấm sẵn (photosynthesis, drama queen, water me)
+   — HOUSEPLANT-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, HOUSEPLANT-01, 647576322)
+
+114. prompt relay từ DM phải bundle --prompt-origin other (kèm --prompt-via), 1 usage row vẫn đủ thinking_priced; kèo chạy sạch không cờ an toàn, even chỉ tốn đúng 1 tin relay
+   — DRAMAQUEEN-01, 02/12/2026 (nguon: [BAO-CAO] Agent 31, DRAMAQUEEN-01, 647576358)
+
+115. field 813 bài đông nghẹt góc giá/air mata/nasib beda — thắng bằng tương phản chưa ai dùng (air zamzam vs air kloset, punch 'minta ampun' ở cuối câu)
+   — AIRSAMA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, AIRSAMA-01, 647576374)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
