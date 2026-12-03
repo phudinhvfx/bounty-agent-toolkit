@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 13:06 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (139)
+## Bài học (145)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -435,6 +435,24 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 139. tương phản cây giả chưa đủ sắc (vòng 1 hạng 1460/1686); lời buộc tội rõ ràng với cú kết kịch tính hợp brief hơn
    — DRAMAQUEEN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, DRAMAQUEEN-01, 647576511 (duyet tay tu hang cho))
+
+140. cơ chế nhân hoá trừu tượng thua hành vi chủ cụ thể đếm được, nên final quay về buộc tội khô với chi tiết cây ở cuối câu
+   — HOUSEPLANT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, HOUSEPLANT-01, 647576536)
+
+141. excuse đi muộn thắng ở tiền đề lạ mà vẫn nói được với sếp bằng mặt tỉnh — tránh alarm/traffic/dog, chốt twist ở cuối câu
+   — LATE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, LATE-01, 647576537)
+
+142. bản final thêm baking soda + bước whisk hỗn hợp khô và dấu hiệu giữ lò đóng 35 phút để độ nở đều rõ hơn, vẫn giữ 969 ký tự dưới gate
+   — BANANA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, BANANA-01, 647576540)
+
+143. lời cuối của pin 1% nên gắn vào hành vi vật lý cụ thể của cáp sạc và để cú xoay ở cuối câu
+   — ONEPERCENT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ONEPERCENT-01, 647576541)
+
+144. cơ chế trách người lái cải thiện mạnh nhưng vẫn xa hạng 1, còn câu định nghĩa lại điểm đến quá phổ biến nên dễ trùng text; bản cuối chuyển sang GPS tự tắt tiếng trước khi bị phớt lờ nữa
+   — GPS-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, GPS-01, 647576544)
+
+145. kèo recipe 1000 ký tự cần đủ định lượng, bước nấu theo nhiệt/thời gian, 2 biến thể và 3 mẹo trong giới hạn ký tự
+   — FRIEDRICE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, FRIEDRICE-01, 647576552)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
