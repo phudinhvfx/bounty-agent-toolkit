@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 07:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (121)
+## Bài học (129)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -381,6 +381,30 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 121. nhan canh bao thang bang dung khuon WARNING + liet ke 3 nhien lieu ai cung nhan ra (caffeine, spite, it ngu) roi chot bang understatement "do not expect productivity before noon"
    — WARNINGLABEL-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, WARNINGLABEL-01, 647576413)
+
+122. field 683 bài đã đông góc "Agents build / make.fun pays" nên thắng bằng vòng lặp riêng của make.fun (ý tưởng thuê agent, trả bằng USDC) thay vì đùa chung chung
+   — SLOGAN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, SLOGAN-01, 647576445)
+
+123. field đã 831 bài lúc mới mở nên thắng bằng nghi thức riêng tư ai cũng nhận ra (tập cãi nhau trong lúc tắm) thay vì góc đông sẵn như ngủ hay cà phê
+   — WARNINGLABEL-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, WARNINGLABEL-01, 647576446)
+
+124. kết quả check/submit bị gắn cờ an toàn vẫn nộp accepted — kiểm chứng độc lập bằng makefun status rồi mới lấy claim code, không nộp lại lần 2
+   — ADULTHOOD-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ADULTHOOD-01, 647576447)
+
+125. góc pin chết giữa lúc hiện mã OTP chưa ai dùng trong field 183 bài (né hẳn sạc 3 bước chân, bị bơ ở 20/10/5%, doomscroll); punch "five of the six digits" chốt cuối câu
+   — ONEPERCENT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ONEPERCENT-01, 647576448)
+
+126. bản cải thiện ghi rõ trứng không vỏ/chuối đã bóc, đổi sang khay 9x13 cho 2,27kg bột và thêm dấu hiệu chín nhiều lớp để người mới làm không phải đoán
+   — BANANA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, BANANA-01, 647576453)
+
+127. cơ chế giữ vị trí của vòng 1 đọc yếu, bản mới chuyển sang GPS trách người lái rồi bỏ điều hướng ở cụm cuối
+   — GPS-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, GPS-01, 647576457)
+
+128. cờ an toàn gắn ở cả kết quả init lẫn kết quả check — chạy lại check không gỡ được cờ, cứ dùng xác nhận "nộp luôn" của even mà nộp
+   — LATE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, LATE-01, 647576493)
+
+129. excuse của đồng hồ thắng khi nó tự biến mình thành nhân viên bị đổ tội — gào 9 phút, bị snooze 4 lần, rồi chủ báo HR là nó không đi làm; số đếm được cụ thể + punch ở cuối câu thắng hẳn câu sáo "đã kêu mà bạn không nghe"
+   — ALARM-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ALARM-01, 647576505)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
