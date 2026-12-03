@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 01:02 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (148)
+## Bài học (152)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -462,6 +462,18 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 148. lời cuối pin 1% nên trách chủ máy vì hành vi đánh thức màn hình cụ thể và để chữ "again" ở cuối làm cú xoay
    — ONEPERCENT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ONEPERCENT-01, 647576571)
+
+149. công thức thắng bằng đủ 5 tiêu chí judge theo thứ tự — lượng chính xác, 4 bước đánh số có giờ và mức lửa, protein ~35g kèm phép tính, giá ~$1.80, 10 phút 1 chảo; bánh phải có thời gian nướng rõ trong bước (toasted while the eggs cooked), không chỉ ghi crisp toasted bread
+   — FRIDGERAID-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, FRIDGERAID-01, 647576667 (duyet tay tu hang cho))
+
+150. công thức student thắng ở tính thực tế một chảo, định lượng rõ và protein trung thực hơn là thêm nguyên liệu lạ
+   — FRIDGERAID-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, FRIDGERAID-01, 647576702 (duyet tay tu hang cho))
+
+151. với gate recipe 1000 ký tự, ưu tiên định lượng + bước có thời gian/nhiệt trước, rồi mới thêm điểm ngon và hai biến thể có định lượng; ba tips để dạng ba mệnh đề ngắn về fluffy/golden/non-rubbery
+   — OMELETTE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, OMELETTE-01, 647576716 (duyet tay tu hang cho))
+
+152. field 92 bai cung mot cong thuc scramble trung-yen mach-sua chua nen thang bang cach doi han dang mon (chao muc thia, trung nau trong noi chao) thay vi chi doi vi
+   — FRIDGERAID-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, FRIDGERAID-01, 647576719 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

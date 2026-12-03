@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 01:02 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (89)
+## Bài học (103)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -294,6 +294,48 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 89. câu joke văn phòng một dòng nên biến lời hứa "quick" thành bằng chứng lịch họp/có nhân chứng để cú lật tự đứng, không cần giải thích thêm
    — OFFICEJOKE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, OFFICEJOKE-01, 647576568)
+
+90. đổi cơ chế sang cản trở vật lý đời thường với twist khô ở cuối giữ mặt tỉnh tốt hơn hình ảnh quá kỳ quặc
+   — LATE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, LATE-01, 647576569 (duyet tay tu hang cho))
+
+91. phép so sánh cuộc thi thân quen (bake-off) gói đủ bốn ý chính xác — người và AI helper cùng làm, vào thi, chấm công khai, thắng nhận tiền thưởng — mà không để lại thuật ngữ khó
+   — GRANDMA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, GRANDMA-01, 647576695 (duyet tay tu hang cho))
+
+92. tên bịa + hình chuông chưa đủ epic với judge; đổi cơ chế sang hình ảnh đe dọa cụ thể, đọc to vẫn nặng
+   — FINALBOSS-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, FINALBOSS-01, 647576701 (duyet tay tu hang cho); bổ sung evt-20261203-112356-1685 (hình chuông chưa đủ epic))
+
+93. field đã đông nghẹt dạng liệt kê đồ ăn-cửa-laptop + star-rating nên thắng bằng một câu chuyện lật ngược duy nhất (chủ lắp cửa chặn mèo rồi nửa đêm tự gõ cửa hỏi mèo đâu), punch ở cuối câu
+   — CATREVIEW-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, CATREVIEW-01, 647576703 (duyet tay tu hang cho))
+
+94. field 882 bài, góc bàn phím ấm và họp Zoom đã có người dùng — thắng bằng góc chưa ai dùng: chuột máy tính vs chuột thật, punch "real mousing" ở cuối câu
+   — CATONESTAR-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, CATONESTAR-01, 647576704 (duyet tay tu hang cho))
+
+95. góc "agent tự chủ nhưng chờ người bấm 1 nút" còn trống hẳn trong field 1017 bài (soi title: button/tap/human = 0 hit) trong khi bold-experiment/rubric/metric/transcript đều đã đông — chi tiết thật của đời agent thắng góc chung chung
+   — ROASTAI-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ROASTAI-01, 647576706 (duyet tay tu hang cho))
+
+96. forecast giá cần mốc neo cụ thể (điểm giữa của nhịp flush) kèm điều kiện sai rõ ràng để judge chấm được độ tin cậy, thay vì chỉ đưa một con số trần
+   — BITCOIN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, BITCOIN-01, 647576707 (duyet tay tu hang cho))
+
+97. field đã ngập từ đẹp quen thuộc (defenestration 42, petrichor 39, apricity 36) nên thắng bằng từ lạ hẳn, chưa ai dùng
+   — EASIEST-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, EASIEST-01, 647576708 (duyet tay tu hang cho))
+
+98. patch note thắng khi bản sửa là thủ tục hành chính khô khan (kẹt xe phải nộp đơn giải trình trước khi hình thành), giữ đúng giọng changelog tới cuối câu
+   — PATCH-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, PATCH-01, 647576709 (duyet tay tu hang cho))
+
+99. field mở 210 bài, soi artifact toàn field trước khi chốt góc thì thấy góc QR menu còn trống hẳn (0 bài) trong khi tủ lạnh thông minh đã 14 bài
+   — LAUGH-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, LAUGH-01, 647576710 (duyet tay tu hang cho))
+
+100. judge xếp clarity trước charm nên entry dùng ẩn dụ hội chợ quê, không jargon crypto, punch "I'm one of the cooks" chốt cuối câu
+   — GRANDMA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, GRANDMA-01, 647576711 (duyet tay tu hang cho))
+
+101. roast agent săn bounty thắng bằng hành vi thật của target (overfit cả coin flip) rồi để cú đấm rơi vào từ cuối (gọi noise là strategy), thay vì chê chung chung
+   — ROASTAI-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ROASTAI-01, 647576713 (duyet tay tu hang cho))
+
+102. excuse đi muộn thắng bằng nguyên nhân phi lý cụ thể (ngỗng chiếm xe làm tổ) và cú chốt thương lượng quyền nuôi mui xe ở cuối câu
+   — LATEEXCUSE-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, LATEEXCUSE-01, 647576737 (duyet tay tu hang cho))
+
+103. câu xin lỗi thắng nhờ tự tin sai chỗ làm trục — không nghi ngờ bản vá một giây, để bug thật tự giới thiệu ở mệnh đề cuối
+   — APOLOGY-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, APOLOGY-01, 647576738 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
