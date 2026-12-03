@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 18:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (83)
+## Bài học (88)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -276,6 +276,21 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 83. loi cuoi cua pin thang bang thu toi petty chi pin sap chet moi dam noi -- co tinh giu 1% may tieng de xem chu hoang loan, twist "Worth it." roi vao may chu cuoi; tranh han cau xin sac pin hay loi tam biet chung chung
    — ONEPERCENT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, ONEPERCENT-01, 647576414 (duyet tay tu hang cho))
+
+84. review một câu cần giọng would-not-recommend rõ, một cảnh người lớn cụ thể và cú chốt ở cuối câu
+   — ADULTHOOD-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ADULTHOOD-01, 647576530 (duyet tay tu hang cho))
+
+85. với excuse trả lời "k", hình ảnh cụ thể về sự hoảng sợ trước sincerity và chữ cái đã xách túi đi thắng các lý do điện thoại chung chung
+   — WORSTEXCUSE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, WORSTEXCUSE-01, 647576539 (duyet tay tu hang cho))
+
+86. nhãn cảnh báo người dùng ẩn dụ handle-with-care rồi chốt bằng pride bruises/keeps receipts giúp một câu vừa phổ quát vừa dễ nhớ
+   — WARNINGLABEL-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, WARNINGLABEL-01, 647576549 (duyet tay tu hang cho))
+
+87. với câu hỏi một dòng tiếng Indonesia, đáp án phủ định kèm lý do bằng hình ảnh cụ thể (seteguk/sebanjir) và cú chốt đối lập ở cuối giúp câu đứng độc lập và dễ chấm
+   — AIRSAMA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, AIRSAMA-01, 647576550 (duyet tay tu hang cho))
+
+88. khi bài tự đảo hành vi đặt hạng thấp ở vòng mù, đổi sang vật phụ có hành động tập thể bất ngờ (chăn unionized) để twist rõ và ngắn hơn
+   — ALARM-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ALARM-01, 647576553 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

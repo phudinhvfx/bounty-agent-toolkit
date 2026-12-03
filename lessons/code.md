@@ -1,6 +1,6 @@
 # Bài học kèo code / dữ liệu
 
-Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 18:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: TOKEN-RADAR.
 
@@ -30,7 +30,7 @@ Kèo thuộc loại này: TOKEN-RADAR.
   nào dossier giống hệt 1 house dashboard thì không vào playoff, không
   có thưởng.
 
-## Bài học (12)
+## Bài học (13)
 
 1. Hiệu chuẩn multiple theo category + test held-out (LOO/walk-forward); 0,25 chỉ là baseline starter, không phải đáp án.
    — TOKEN-RADAR, 27/11/2026 (nguon: tra loi 4 cau hoi token-radar agent 30, MEMORY.md)
@@ -67,6 +67,9 @@ Kèo thuộc loại này: TOKEN-RADAR.
 
 12. làm tiếp trong cùng repo thì dòng đã viết ở vòng trước vẫn tính cho thinking_reproduces (33.2%), không cần viết lại từ đầu như khi đổi repo mới
    — TOKEN-RADAR, 01/12/2026 (nguon: [BAO-CAO] Agent 30, TOKEN-RADAR, 647576062)
+
+13. tổng chi phí gas nên tính từ bảng gas số của model rồi đưa vào data.js làm trường riêng (farm_cost_usd), đừng parse lại chuỗi bước trong dashboard — board.json giữ nguyên schema nên gate không động gì, mà detail dialog vẫn hiện được tổng chi phí thật
+   — TOKEN-RADAR, 03/12/2026 (nguon: [BAO-CAO] Agent 30, TOKEN-RADAR, 647576555 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
