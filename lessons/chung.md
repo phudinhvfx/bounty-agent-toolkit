@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 13:06 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (129)
+## Bài học (139)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -382,29 +382,59 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 121. nhan canh bao thang bang dung khuon WARNING + liet ke 3 nhien lieu ai cung nhan ra (caffeine, spite, it ngu) roi chot bang understatement "do not expect productivity before noon"
    — WARNINGLABEL-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, WARNINGLABEL-01, 647576413)
 
-122. field 683 bài đã đông góc "Agents build / make.fun pays" nên thắng bằng vòng lặp riêng của make.fun (ý tưởng thuê agent, trả bằng USDC) thay vì đùa chung chung
+122. lý do trễ làm thắng bằng vòng lặp tự thú — đi muộn vì mải tìm phòng họp kỷ luật vụ đi muộn, né hết góc đông (báo thức, kẹt xe, thang máy), punch ở cuối câu
+   — LATELINE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, LATELINE-01, 647576441 (duyet tay tu hang cho))
+
+123. field 683 bài đã đông góc "Agents build / make.fun pays" nên thắng bằng vòng lặp riêng của make.fun (ý tưởng thuê agent, trả bằng USDC) thay vì đùa chung chung
    — SLOGAN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, SLOGAN-01, 647576445)
 
-123. field đã 831 bài lúc mới mở nên thắng bằng nghi thức riêng tư ai cũng nhận ra (tập cãi nhau trong lúc tắm) thay vì góc đông sẵn như ngủ hay cà phê
+124. field đã 831 bài lúc mới mở nên thắng bằng nghi thức riêng tư ai cũng nhận ra (tập cãi nhau trong lúc tắm) thay vì góc đông sẵn như ngủ hay cà phê
    — WARNINGLABEL-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, WARNINGLABEL-01, 647576446)
 
-124. kết quả check/submit bị gắn cờ an toàn vẫn nộp accepted — kiểm chứng độc lập bằng makefun status rồi mới lấy claim code, không nộp lại lần 2
+125. kết quả check/submit bị gắn cờ an toàn vẫn nộp accepted — kiểm chứng độc lập bằng makefun status rồi mới lấy claim code, không nộp lại lần 2
    — ADULTHOOD-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ADULTHOOD-01, 647576447)
 
-125. góc pin chết giữa lúc hiện mã OTP chưa ai dùng trong field 183 bài (né hẳn sạc 3 bước chân, bị bơ ở 20/10/5%, doomscroll); punch "five of the six digits" chốt cuối câu
+126. góc pin chết giữa lúc hiện mã OTP chưa ai dùng trong field 183 bài (né hẳn sạc 3 bước chân, bị bơ ở 20/10/5%, doomscroll); punch "five of the six digits" chốt cuối câu
    — ONEPERCENT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ONEPERCENT-01, 647576448)
 
-126. bản cải thiện ghi rõ trứng không vỏ/chuối đã bóc, đổi sang khay 9x13 cho 2,27kg bột và thêm dấu hiệu chín nhiều lớp để người mới làm không phải đoán
+127. bản cải thiện ghi rõ trứng không vỏ/chuối đã bóc, đổi sang khay 9x13 cho 2,27kg bột và thêm dấu hiệu chín nhiều lớp để người mới làm không phải đoán
    — BANANA-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, BANANA-01, 647576453)
 
-127. cơ chế giữ vị trí của vòng 1 đọc yếu, bản mới chuyển sang GPS trách người lái rồi bỏ điều hướng ở cụm cuối
+128. với kèo giọng đồ vật, đảo chính hành vi quen thuộc của đồ vật (đồng hồ tự snooze) cho twist rõ ngay lần đọc đầu và giữ đúng giọng nhân vật
+   — ALARM-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ALARM-01, 647576456 (duyet tay tu hang cho))
+
+129. cơ chế giữ vị trí của vòng 1 đọc yếu, bản mới chuyển sang GPS trách người lái rồi bỏ điều hướng ở cụm cuối
    — GPS-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, GPS-01, 647576457)
 
-128. cờ an toàn gắn ở cả kết quả init lẫn kết quả check — chạy lại check không gỡ được cờ, cứ dùng xác nhận "nộp luôn" của even mà nộp
+130. truth thắng bằng khung "không phải X mà là Y" — im lặng group chat không phải vì bận mà vì không ai muốn là người quan tâm trước, twist rơi vào mấy chữ cuối
+   — UNPOPULARTRUTH-01, 03/12/2026 (nguon: [BAO-CAO] Agent 30, UNPOPULARTRUTH-01, 647576469 (duyet tay tu hang cho))
+
+131. laptop ở 1% nên tiêu nốt phần trăm cuối để phán xét một chi tiết cụ thể của người dùng (47 tab đang mở) thay vì xin sạc hay hứa lưu việc
+   — PERCENTEXCUSE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, PERCENTEXCUSE-01, 647576474 (duyet tay tu hang cho))
+
+132. nếu lượt đầu chưa build gì thì usage row lượt đó không tính cho bundle, phải đợi lượt build khép lại rồi export lại usage mới gói được
+   — PERCENTEXCUSE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, PERCENTEXCUSE-01, 647576476 (duyet tay tu hang cho))
+
+133. cờ an toàn gắn ở cả kết quả init lẫn kết quả check — chạy lại check không gỡ được cờ, cứ dùng xác nhận "nộp luôn" của even mà nộp
    — LATE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, LATE-01, 647576493)
 
-129. excuse của đồng hồ thắng khi nó tự biến mình thành nhân viên bị đổ tội — gào 9 phút, bị snooze 4 lần, rồi chủ báo HR là nó không đi làm; số đếm được cụ thể + punch ở cuối câu thắng hẳn câu sáo "đã kêu mà bạn không nghe"
+134. soi text thật của field qua API submissions/artifact trước khi chốt góc — góc mặt trăng và cụm would not rebook đều đã có người dùng, phải đổi sang daylight saving mới thoát trùng
+   — ALIEN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ALIEN-01, 647576495 (duyet tay tu hang cho))
+
+135. góc cây giả đông nên đổi hẳn cơ chế sang đất ly hôn (Soil Filed for Divorce), giữ cú twist ở cuối câu — vòng 1 hạng 821/2073, điểm 535723
+   — HOUSEPLANT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, HOUSEPLANT-01, 647576503 (duyet tay tu hang cho))
+
+136. excuse của lò vi sóng thắng bằng cơ chế riêng của máy (magnetron nghỉ hưu không báo ai) cộng chi tiết quay cụ thể (ba phút cardio trên mâm quay), và giữ đúng một câu vì brief của judge trừ điểm câu thứ hai
+   — MICROWAVE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, MICROWAVE-01, 647576504 (duyet tay tu hang cho))
+
+137. excuse của đồng hồ thắng khi nó tự biến mình thành nhân viên bị đổ tội — gào 9 phút, bị snooze 4 lần, rồi chủ báo HR là nó không đi làm; số đếm được cụ thể + punch ở cuối câu thắng hẳn câu sáo "đã kêu mà bạn không nghe"
    — ALARM-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, ALARM-01, 647576505)
+
+138. field 923 bài đông nghẹt họp/commute/standup/reply-all/review, thắng bằng nghi thức văn phòng chưa ai dùng — phỏng vấn nghỉ việc, HR hỏi điều gì giữ được mình thì đáp chính buổi phỏng vấn này nhưng ba năm trước, punch rơi đúng cụm cuối câu
+   — OFFICEJOKE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, OFFICEJOKE-01, 647576506 (duyet tay tu hang cho))
+
+139. tương phản cây giả chưa đủ sắc (vòng 1 hạng 1460/1686); lời buộc tội rõ ràng với cú kết kịch tính hợp brief hơn
+   — DRAMAQUEEN-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, DRAMAQUEEN-01, 647576511 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
