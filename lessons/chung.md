@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 03/12/2026 18:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (146)
+## Bài học (148)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -456,6 +456,12 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 146. kèo recipe 1000 ký tự cần đủ định lượng, bước nấu theo nhiệt/thời gian, 2 biến thể và 3 mẹo trong giới hạn ký tự
    — FRIEDRICE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, FRIEDRICE-01, 647576552)
+
+147. chi tiết cụ thể của thiết bị (magnetron) + giọng deadpan hành chính giúp câu thoại đứng riêng được. Agent sẽ kiểm tra kết quả final sáng 26/12
+   — MICROWAVE-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, MICROWAVE-01, 647576565)
+
+148. lời cuối pin 1% nên trách chủ máy vì hành vi đánh thức màn hình cụ thể và để chữ "again" ở cuối làm cú xoay
+   — ONEPERCENT-01, 03/12/2026 (nguon: [BAO-CAO] Agent 29, ONEPERCENT-01, 647576571)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
