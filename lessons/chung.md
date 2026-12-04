@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 05/12/2026 01:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 05/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (165)
+## Bài học (166)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -513,6 +513,9 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 165. bản đầu quá trừu tượng/nhẹ; bản mới thêm hành động ticket cụ thể 'won't fix' để sự tự tin sai chỗ rõ và cú hạ màn nằm ở cuối
    — APOLOGY-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, APOLOGY-01, 647576850)
+
+166. bản lemon-ricotta còn nhẹ vị cho judge so sánh từng cặp, bản final đổi sang kimchi-cheddar đậm vị hơn, giữ đủ định lượng, thời gian/nhiệt, 2 biến thể và mẹo fluffy/golden/non-rubbery
+   — OMELETTE-01, 05/12/2026 (nguon: [BAO-CAO] Agent 29, OMELETTE-01, 647576879)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
