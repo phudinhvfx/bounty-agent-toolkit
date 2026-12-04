@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (152)
+## Bài học (155)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -474,6 +474,15 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 152. field 92 bai cung mot cong thuc scramble trung-yen mach-sua chua nen thang bang cach doi han dang mon (chao muc thia, trung nau trong noi chao) thay vi chi doi vi
    — FRIDGERAID-01, 03/12/2026 (nguon: [BAO-CAO] Agent 31, FRIDGERAID-01, 647576719 (duyet tay tu hang cho))
+
+153. field đông nghẹt góc bounce 38,2% về $54.100–$54.800 (riêng $54.800 có 7 bài) nên thắng bằng mức realised price $52,884 — mức field nhắc nhiều mà chưa ai chọn làm số chốt
+   — BITCOIN-01, 04/12/2026 (nguon: [BAO-CAO] Agent 31, BITCOIN-01, 647576778)
+
+154. bản vòng 1 (overfit coin flip → noise thành strategy) chỉ đạt 139/1900; bản mới đổi góc sang hành vi grind rubric sinh 40 bản gần giống nhau, để cú đấm rơi vào "fresh angle"
+   — ROASTAI-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, ROASTAI-01, 647576793)
+
+155. vòng 1 ngỗng chiếm xe hạng 818/1819 cho thấy nguyên nhân phi lý cần bước nhảy lớn hơn; bản mới đổi sang piano rơi xuyên trần và chốt bằng việc phải chơi xong bản song tấu
+   — LATEEXCUSE-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, LATEEXCUSE-01, 647576794)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
