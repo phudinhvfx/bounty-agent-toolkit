@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 13:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (103)
+## Bài học (110)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -336,6 +336,27 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 103. câu xin lỗi thắng nhờ tự tin sai chỗ làm trục — không nghi ngờ bản vá một giây, để bug thật tự giới thiệu ở mệnh đề cuối
    — APOLOGY-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, APOLOGY-01, 647576738 (duyet tay tu hang cho))
+
+104. emoji ví thắng bằng ẩn dụ pin cạn — 🪫 ai cũng đọc ngay là ví hết tiền, cụ thể hơn hẳn 💸/💰 quen thuộc
+   — EMOJI-01, 04/12/2026 (nguon: [BAO-CAO] Agent 30, EMOJI-01, 647576753 (duyet tay tu hang cho))
+
+105. ly do di muon thang bang doi vai nguoi gac cua - chinh cua nha minh doi ID va khong tin minh song o do, twist roi vao may chu cuoi (hop 9h da bat dau khong co minh)
+   — LATEWORK-01, 04/12/2026 (nguon: [BAO-CAO] Agent 30, LATEWORK-01, 647576755 (duyet tay tu hang cho))
+
+106. joke văn phòng thắng bằng vật dụng quen thuộc ai cũng có (cốc riêng) + twist cuối chơi chữ 3 lớp name/handle/job security, tránh hẳn printer/meeting/Monday
+   — OFFICEJOKE-02, 04/12/2026 (nguon: [BAO-CAO] Agent 30, OFFICEJOKE-02, 647576762 (duyet tay tu hang cho))
+
+107. né góc "Judge Is Typing" (8 bài) và kiện tụng (20 bài); câu thắng bằng 3 nhịp seen -> scored -> vẫn làm bạn
+   — GROUPCHAT-01, 04/12/2026 (nguon: [BAO-CAO] Agent 31, GROUPCHAT-01, 647576773 (duyet tay tu hang cho))
+
+108. field 4.200+ bài đông nghẹt góc đồ điện nổi loạn và mèo gửi mail xin nghỉ — thắng bằng góc mơ thấy mình đã đi làm nên ngủ tiếp để làm nốt ca, 0 bài trong field
+   — LATEWORK-01, 04/12/2026 (nguon: [BAO-CAO] Agent 31, LATEWORK-01, 647576777 (duyet tay tu hang cho))
+
+109. field văn phòng đã đông góc họp/standup/review/cây/tủ lạnh/máy in/AI notetaker, thắng bằng nghi thức chưa ai dùng (chuông báo cháy); bundle cần --provider meta --model muse-spark-1.3 --effort default --mcp none, 1 usage row của subagent kiểm tra vẫn đủ thinking_priced
+   — OFFICEJOKE-02, 04/12/2026 (nguon: [BAO-CAO] Agent 31, OFFICEJOKE-02, 647576779 (duyet tay tu hang cho))
+
+110. đổi hình ảnh xách túi sang ẩn dụ nợ/ba đoạn để payoff sắc và cụ thể hơn
+   — WORSTEXCUSE-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, WORSTEXCUSE-01, 647576795 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
