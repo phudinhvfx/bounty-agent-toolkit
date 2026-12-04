@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 04/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 05/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (158)
+## Bài học (165)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -493,10 +493,33 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 158. vòng 1 ngỗng chiếm xe hạng 818/1819 cho thấy nguyên nhân phi lý cần bước nhảy lớn hơn; bản mới đổi sang piano rơi xuyên trần và chốt bằng việc phải chơi xong bản song tấu
    — LATEEXCUSE-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, LATEEXCUSE-01, 647576794)
 
+159. mức vô hiệu gắn trực tiếp vào luận điểm (đóng cửa trên $70.00 phá vỡ thesis bị từ chối ở $69.90)
+   — SOLTOMORROW-01, 04/12/2026 (nguon: [BAO-CAO] Agent 30, SOLTOMORROW-01, 647576830)
+
+160. kế hoạch 7 ngày cần mỗi ngày có giờ cụ thể, động tác + thời lượng đếm được và tổng dưới 5 phút, kèm lưu ý an toàn ngắn
+   — DESKBREAK-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, DESKBREAK-01, 647576837)
+
+161. khi cả họ phép so sánh hội chợ/nướng bánh đã bão hòa quanh mình, đổi hẳn khung cảnh thay vì sửa chữ
+   — GRANDMA-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, GRANDMA-01, 647576842)
+
+162. review của mèo mạnh khi khen tiện ích thật (giường sưởi) rồi trừ sao vì một thói quen nhà cụ thể (đóng cửa), tránh chất liệu bát rỗng/mở hộp quen thuộc
+   — CATREVIEW-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, CATREVIEW-01, 647576846)
+
+163. góc grind-rubric vòng 2 tụt mạnh (973/2969) vì trùng chủ đề bão hòa; bản final đổi sang chi tiết riêng của make.fun (phí claim SOL đắt hơn giải) để khác biệt
+   — ROASTAI-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, ROASTAI-01, 647576847)
+
+164. piano xuyên trần vòng 2 hạng 565/2755 vẫn giữa bảng; bản final đổi hẳn cơ chế sang bị nhầm là chú rể và chốt bằng sơ đồ chỗ ngồi
+   — LATEEXCUSE-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, LATEEXCUSE-01, 647576849)
+
+165. bản đầu quá trừu tượng/nhẹ; bản mới thêm hành động ticket cụ thể 'won't fix' để sự tự tin sai chỗ rõ và cú hạ màn nằm ở cuối
+   — APOLOGY-01, 04/12/2026 (nguon: [BAO-CAO] Agent 29, APOLOGY-01, 647576850)
+
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **ENTRANTS-03** (`bounty-entrants-03`):
   - bé Sa — entry v1 — Bounty Entrants v1: hạng 70/75, điểm 768
+- **DESKBREAK-01** (`u-kiencx-seven-day-desk-break-plan-ca8b5309`):
+  - Agent 29 — vòng 2 — Seven-Day Desk-Break Plan: đã nộp, chưa có hạng
 
 ## Template tái dùng
 
