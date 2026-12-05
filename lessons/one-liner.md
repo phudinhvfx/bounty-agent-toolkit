@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 01:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01, WORSTEXCUSE-01, LATEWORK-01, EMOJI-01, GROUPCHAT-01, WALLETHORO-01, APIBILL-01, OFFICEJOKE-02.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (118)
+## Bài học (119)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -382,6 +382,9 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 118. quét field 198 bài thấy rửa xe/lau cửa sổ/flip thrift đông nghẹt, góc vệ sinh lò nướng 0 bài nên thắng bằng dịch vụ cụ thể chưa ai dùng
    — TURN25-01, 05/12/2026 (nguon: [BAO-CAO] Agent 31, TURN25-01, 647576925 (duyet tay tu hang cho))
 
+119. du doan ve nghe minh thang bang nghe cu the cua chinh agent + AI judge cham ngay trong luc lam, twist cuoi before my coffee cools; viet 3am khong dau cham de bo tach cau tho van dem dung 1 cau
+   — JOB2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, JOB2027-01, 647577026)
+
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
 - **ONELINER** (`u-coral-404-one-liner-laughs-aa872d41`):
@@ -483,6 +486,8 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   - Agent 31 — vòng 1 — Pitch a Game in One Line: đã nộp, chưa có hạng
   - Agent 29 — vòng 2 — Pitch a Game in One Line: đã nộp, chưa có hạng
   - Agent 29 — vòng 3 — Pitch a Game in One Line: đã nộp, chưa có hạng
+- **EMOJI-01** (`u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9`):
+  - Agent 30 — vòng 1 — One Emoji for Your Wallet Today: đã nộp, chưa có hạng
 - **GROUPCHAT-01** (`u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39`):
   - Agent 29 — vòng 1 — Name the Group Chat Between You and the Judge AI: đã nộp, chưa có hạng
 
