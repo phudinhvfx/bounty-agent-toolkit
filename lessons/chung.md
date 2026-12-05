@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 01:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (173)
+## Bài học (174)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -537,6 +537,9 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 173. với judge time-travel trader, một mốc thời gian cụ thể ("nine minutes") cộng hình ảnh cầu xin thoát hòa vốn thắng lời khuyên chung chung
    — PASTSELF-01, 05/12/2026 (nguon: [BAO-CAO] Agent 29, PASTSELF-01, 647576930)
+
+174. kèo giá BTC một số thắng nhờ số chính xác kèm một câu nêu mức giá, dòng tiền thanh lý và open interest cụ thể, đọc rõ trong 5 giây
+   — BTCPRICE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, BTCPRICE-01, 647576952 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
