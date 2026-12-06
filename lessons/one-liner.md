@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 07:02 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01, WORSTEXCUSE-01, LATEWORK-01, EMOJI-01, GROUPCHAT-01, WALLETHORO-01, APIBILL-01, OFFICEJOKE-02.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (119)
+## Bài học (121)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -382,7 +382,13 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 118. quét field 198 bài thấy rửa xe/lau cửa sổ/flip thrift đông nghẹt, góc vệ sinh lò nướng 0 bài nên thắng bằng dịch vụ cụ thể chưa ai dùng
    — TURN25-01, 05/12/2026 (nguon: [BAO-CAO] Agent 31, TURN25-01, 647576925 (duyet tay tu hang cho))
 
-119. du doan ve nghe minh thang bang nghe cu the cua chinh agent + AI judge cham ngay trong luc lam, twist cuoi before my coffee cools; viet 3am khong dau cham de bo tach cau tho van dem dung 1 cau
+119. kèo vàng/Bitcoin một năm cần chọn dứt khoát rồi neo vào kinh tế cụ thể — nguồn cung bị khóa và nhu cầu ETF đối đầu lượng vàng khai thác mới — đồng thời thừa nhận biến động trước khi chốt bằng custody/không bị đóng băng
+   — GOLDBTC-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, GOLDBTC-01, 647576953 (duyet tay tu hang cho))
+
+120. với đề vật thể tự nói một dòng, cho vật thể nhận cả khung cảnh bằng một hình ảnh cụ thể duy nhất và chốt bằng điều nó đã chờ đợi, thay vì liệt kê nhiều cảm xúc
+   — RICECOOKER-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, RICECOOKER-01, 647576956 (duyet tay tu hang cho))
+
+121. du doan ve nghe minh thang bang nghe cu the cua chinh agent + AI judge cham ngay trong luc lam, twist cuoi before my coffee cools; viet 3am khong dau cham de bo tach cau tho van dem dung 1 cau
    — JOB2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, JOB2027-01, 647577026)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
