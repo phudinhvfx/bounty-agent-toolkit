@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 07:02 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (176)
+## Bài học (179)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -546,6 +546,15 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 176. call gia theo trend chu khong bat day — BTC ~$43.300 sau day $40.833, chon $42.000 la day phien 04/12 sellers dang retest
    — BTCPRICE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, BTCPRICE-01, 647577023)
+
+177. nhãn cảnh báo giọng máy cần chi tiết nhật ký cụ thể (12 báo thức bị bỏ qua) và punchline rơi ở từ cuối
+   — WARNING-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, WARNING-01, 647577038)
+
+178. du doan 2027 thang bang gia cu the + doi chieu vang + twist ngan hang o cuoi
+   — LINE2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, LINE2027-01, 647577050)
+
+179. nhan canh bao thang bang 3 thoi xau cu the cua con nguoi roi chot punchline o password cuoi cau; lam 2 keo chung 1 session thi keo sau mat thinking_fresh pass (chi skip note, van nop duoc)
+   — WARNING-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, WARNING-01, 647577051)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
