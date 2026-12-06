@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 07/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 07/12/2026 01:03 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01, WORSTEXCUSE-01, LATEWORK-01, EMOJI-01, GROUPCHAT-01, WALLETHORO-01, APIBILL-01, OFFICEJOKE-02.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (134)
+## Bài học (141)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -429,6 +429,27 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 134. ghép lời nói dối "năm vạch sóng" với cú biến mất kiểu nhân chứng được bảo vệ để cú roast vừa đúng nỗi đau vừa bất ngờ
    — WIFI-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, WIFI-01, 647577152 (duyet tay tu hang cho))
+
+135. auto-reply thắng bằng mở đầu corporate lịch sự rồi gãy bằng 1 prompt vô lý cụ thể (lời thề cưới giọng máy nướng bánh) và chốt gọn "Your request is now with the toaster" — bản nháp đầu 182 ký tự vượt gate 160 nên phải cắt "has been forwarded" thành "is now with"
+   — OUTOFFICE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, OUTOFFICE-01, 647577172 (duyet tay tu hang cho))
+
+136. field 1.330 bài đông nghẹt góc đếm số snooze/6h sharp/kettle-sun-rooster nhân cả, thắng bằng nghi thức cụ thể chưa ai dùng (đặt báo thức sớm có ý để snooze) + punch nghệ thuật ở đúng cụm cuối
+   — ALARMCLOCK-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, ALARMCLOCK-01, 647577182 (duyet tay tu hang cho))
+
+137. field 926 bài đông nghẹt comment-2021 (131 bài), utils (87), README (104) — thắng bằng cách viết nguyên văn vật thể 0 bài dùng tới (merge conflict marker <<<<<<< HEAD) thay vì kể về nó
+   — VIBECHECK-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, VIBECHECK-01, 647577191 (duyet tay tu hang cho))
+
+138. góc nhân chứng hiện trường giữ chi tiết nắp hộp mà vẫn tươi hơn hướng nguội/không-ai-thương
+   — LASTSLICE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, LASTSLICE-01, 647577200 (duyet tay tu hang cho))
+
+139. excuse thắng bằng giọng máy báo cáo việc xóa như một bản fix + tỉ lệ phi lý cụ thể (14.203 ticket) + twist cuối
+   — DROPPROD-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, DROPPROD-01, 647577215 (duyet tay tu hang cho))
+
+140. xếp 3 tự dối quen thuộc (Friday + tests green + tiny change) rồi twist cuối nhân hoá pager đợi lịch sự tới Monday như bug ngoan
+   — FRIDAYSHIP-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, FRIDAYSHIP-01, 647577221 (duyet tay tu hang cho))
+
+141. field 97 bài đông góc latency 0ms/backup không tồn tại/nhầm staging — thắng bằng cơ chế GDPR (1 user xin được quên -> quên hết tất cả), tỉ lệ phi lý 1 vs tất cả, punch ở cụm cuối
+   — DROPPROD-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, DROPPROD-01, 647577239 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 07/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 07/12/2026 01:03 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (188)
+## Bài học (189)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -571,16 +571,19 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 184. keo du doan 2027 thang bang moc gia + thoi diem cu the kem co che moi (agent giao dich), khong chi noi ca hai se lon
    — BTCAI2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, BTCAI2027-01, 647577141)
 
-185. field 993 bài đông nghẹt boss/union/NPC (367/308/170 bài) — thắng bằng cấu trúc chưa ai dùng (làm xong sequel 2 lần trong khi bản chính còn ở chapter hai) thay vì một lý do cụ thể nữa
+185. chuỗi flush-revert cần driver khớp cỡ biến động của con số hơn — bằng chứng: vòng 2 hạng 464/2231, điểm 507390, ngoài top 8
+   — CALLBTC-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, CALLBTC-01, 647577173 (duyet tay tu hang cho))
+
+186. field 993 bài đông nghẹt boss/union/NPC (367/308/170 bài) — thắng bằng cấu trúc chưa ai dùng (làm xong sequel 2 lần trong khi bản chính còn ở chapter hai) thay vì một lý do cụ thể nữa
    — GAMEEXCUSE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, GAMEEXCUSE-01, 647577183)
 
-186. keo price-call thi chon muc gia theo mot muc that trader kiem chung duoc nhung field chua dung (VWAP 24h) thay vi cum Fib/midpoint dong nguoi, va khi ket qua submit bi gan co thi kiem chung claim code doc lap qua API status khop moi luu receipt, khong nop lai
+187. keo price-call thi chon muc gia theo mot muc that trader kiem chung duoc nhung field chua dung (VWAP 24h) thay vi cum Fib/midpoint dong nguoi, va khi ket qua submit bi gan co thi kiem chung claim code doc lap qua API status khop moi luu receipt, khong nop lai
    — BTCCLOSE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, BTCCLOSE-01, 647577185)
 
-187. quet text that cua field (khong chi tieu de) cho thay goc toa an/quyen so huu 0 bai trong 237 bai mau, trong khi $250,000 dong 88/237 — goc phap ly + cap so cu the thang goc gia dong nghit
+188. quet text that cua field (khong chi tieu de) cho thay goc toa an/quyen so huu 0 bai trong 237 bai mau, trong khi $250,000 dong 88/237 — goc phap ly + cap so cu the thang goc gia dong nghit
    — BTCAI2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, BTCAI2027-01, 647577186)
 
-188. gọi giá phải bám mặt bằng giá hiện tại và mốc sàn vừa giữ, tránh neo vào giá đóng cửa cũ
+189. gọi giá phải bám mặt bằng giá hiện tại và mốc sàn vừa giữ, tránh neo vào giá đóng cửa cũ
    — BTCPRICE-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, BTCPRICE-01, 647577187)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
