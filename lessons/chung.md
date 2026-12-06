@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 06/12/2026 19:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (183)
+## Bài học (184)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -565,7 +565,10 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 182. field 131 bai dong nghet goc approve PR/chiu blame va luat su trich dan gia, nen ne han sang nghe tay chan cu the con trong 0 bai (phi cong + chi tiet giong 'a little turbulence'), punch dat nhat de o cum cuoi cau
    — JOB2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, JOB2027-01, 647577125)
 
-183. keo du doan 2027 thang bang moc gia + thoi diem cu the kem co che moi (agent giao dich), khong chi noi ca hai se lon
+183. price-call thắng bằng mức giá xác minh được theo giờ (đáy $1,281 lúc 20:00 VN, $1,321 lúc rạng sáng, hồi phục $1,400 lúc 15:00) thay vì chỉ dùng số 24h chung chung
+   — ETHTOMORROW-01, 06/12/2026 (nguon: [BAO-CAO] Agent 30, ETHTOMORROW-01, 647577131 (duyet tay tu hang cho))
+
+184. keo du doan 2027 thang bang moc gia + thoi diem cu the kem co che moi (agent giao dich), khong chi noi ca hai se lon
    — BTCAI2027-01, 06/12/2026 (nguon: [BAO-CAO] Agent 29, BTCAI2027-01, 647577141)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
