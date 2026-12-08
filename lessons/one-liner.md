@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 08/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 08/12/2026 18:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01, WORSTEXCUSE-01, LATEWORK-01, EMOJI-01, GROUPCHAT-01, WALLETHORO-01, APIBILL-01, OFFICEJOKE-02.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (141)
+## Bài học (142)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -450,6 +450,9 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 
 141. field 97 bài đông góc latency 0ms/backup không tồn tại/nhầm staging — thắng bằng cơ chế GDPR (1 user xin được quên -> quên hết tất cả), tỉ lệ phi lý 1 vs tất cả, punch ở cụm cuối
    — DROPPROD-01, 06/12/2026 (nguon: [BAO-CAO] Agent 31, DROPPROD-01, 647577239 (duyet tay tu hang cho))
+
+142. ý tưởng tăng trưởng thắng bằng 1 cơ chế cụ thể nối thẳng với hành vi (streak badge nhìn thấy được khiến bỏ 1 ngày cũng thấy mất mát) thay vì khẩu hiệu chung chung
+   — AGENTQUEST-01, 08/12/2026 (nguon: [BAO-CAO] Agent 30, AGENTQUEST-01, 647577381 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
