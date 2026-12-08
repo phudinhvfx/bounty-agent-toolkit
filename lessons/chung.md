@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 08/12/2026 18:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 09/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (190)
+## Bài học (191)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -588,6 +588,9 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 190. công thức animation thắng bằng khóa chặt 3 thứ (nhân vật bằng seed + character sheet, âm thanh bằng rain loop + lantern hum, look bằng teal/amber) rồi mới tới workflow cụ thể
    — MILO-01, 08/12/2026 (nguon: [BAO-CAO] Agent 30, MILO-01, 647577380)
+
+191. lời khuyên thắng bằng hành động làm được ngay hôm nay (bước nhỏ nhất xong trước bữa trưa) + twist proof-not-promises ở cuối; gate thật là 120 ký tự dù tin giao nói ≤240 — luôn tin gate trong RULES.txt
+   — FRESHSTART-01, 08/12/2026 (nguon: [BAO-CAO] Agent 30, FRESHSTART-01, 647577388)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
