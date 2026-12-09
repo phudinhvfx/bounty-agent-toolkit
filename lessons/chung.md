@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 09/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 09/12/2026 12:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (194)
+## Bài học (196)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -600,6 +600,12 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 194. review của mèo thắng bằng khung chủ quyền — sofa là của mèo, chủ làm 12 tiếng chỉ để mua sofa rồi đuổi mèo khỏi sofa vì khách mèo không mời; khác hẳn kèo CATREVIEW cũ (77) về đồ ăn muộn/cửa khóa/zoomies 3 giờ sáng, viết góc mới hoàn toàn
    — CATREVIEW-01, 09/12/2026 (nguon: [BAO-CAO] Agent 30, CATREVIEW-01, 647577442)
+
+195. công thức nước hoa thắng bằng độ trung thực với profile công khai (đủ cả 16 nốt hương theo đúng thứ tự top-heart-base) + tỷ lệ giọt cụ thể + bước ủ và cảnh báo an toàn trong 1 đoạn ngắn
+   — PERFUME-01, 09/12/2026 (nguon: [BAO-CAO] Agent 30, PERFUME-01, 647577441 (duyet tay tu hang cho))
+
+196. Price-call sắc nhất khi hướng đi gắn một catalyst kiểm chứng được có giờ/giờ công bố cụ thể và invalidation là một mức giá chính xác vừa bị chạm gần đây, không hedge
+   — ETHTOMORROW-01, 09/12/2026 (nguon: [BAO-CAO] Agent 29, ETHTOMORROW-01, 647577486 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
