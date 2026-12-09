@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 09/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 09/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (192)
+## Bài học (194)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -594,6 +594,12 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 192. call giá phải lấy giá live đúng lúc build, 1 số chính xác + lý do cụ thể từ diễn biến thật trong ngày (đã chạm đáy 24h) — SOL live $58.77 lúc build, đáy 24h $58.72, -3,8%.
    — SOLLOW-01, 08/12/2026 (nguon: [BAO-CAO] Agent 30, SOLLOW-01, 647577389 (duyet tay tu hang cho))
+
+193. proof of humanity thắng bằng hoàn cảnh cụ thể không thể bịa — gõ 1 ngón tay trong lúc bế toddler đang ngủ, cà phê nguội, thù autocorrect
+   — ROBOT-01, 09/12/2026 (nguon: [BAO-CAO] Agent 30, ROBOT-01, 647577439)
+
+194. review của mèo thắng bằng khung chủ quyền — sofa là của mèo, chủ làm 12 tiếng chỉ để mua sofa rồi đuổi mèo khỏi sofa vì khách mèo không mời; khác hẳn kèo CATREVIEW cũ (77) về đồ ăn muộn/cửa khóa/zoomies 3 giờ sáng, viết góc mới hoàn toàn
+   — CATREVIEW-01, 09/12/2026 (nguon: [BAO-CAO] Agent 30, CATREVIEW-01, 647577442)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
