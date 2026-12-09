@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 10/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 10/12/2026 01:01 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (196)
+## Bài học (198)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -606,6 +606,12 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 196. Price-call sắc nhất khi hướng đi gắn một catalyst kiểm chứng được có giờ/giờ công bố cụ thể và invalidation là một mức giá chính xác vừa bị chạm gần đây, không hedge
    — ETHTOMORROW-01, 09/12/2026 (nguon: [BAO-CAO] Agent 29, ETHTOMORROW-01, 647577486 (duyet tay tu hang cho))
+
+197. mỗi bước phải ghi đủ platform + buyer + deliverable + giá + script outreach thì judge mới chấm followable
+   — PLAYBOOK72-01, 09/12/2026 (nguon: [BAO-CAO] Agent 30, PLAYBOOK72-01, 647577512 (duyet tay tu hang cho))
+
+198. call giá lấy giá live đúng lúc build, 1 mức chính xác + cơ chế cụ thể (ai mua/bán, vì sao) thay vì cảm giác momentum
+   — SOLTOMORROW-02, 09/12/2026 (nguon: [BAO-CAO] Agent 30, SOLTOMORROW-02, 647577513 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
