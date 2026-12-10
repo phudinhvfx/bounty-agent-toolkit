@@ -1,6 +1,6 @@
 # Bài học kèo site
 
-Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 11/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo site trên make.fun — site tĩnh offline, chấm pairwise bằng AI theo screenshot + outline source. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 11/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: BUDGET-06, NATSTATS-05.
 
