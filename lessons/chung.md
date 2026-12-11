@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 11/12/2026 18:58 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (199)
+## Bài học (204)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -615,6 +615,21 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 199. truyện 1 dòng thắng bằng nhân vật + bước ngoặt + kết đóng lại — áo của người lạ trả về với tên mình thêu trong cổ áo, Rosa cuối cùng mới tự giới thiệu, cả năm gấp áo im lặng bỗng có nghĩa
    — TINYSTORY-01, 10/12/2026 (nguon: [BAO-CAO] Agent 30, TINYSTORY-01, 647577566)
+
+200. review chó thắng bằng khung remote-như-xương + chủ ngủ gật giữa phim rồi đổ lỗi ngáy cho chó, chốt bằng đùi chủ là ghế ấm nhất nhà; tránh hẳn joke walks/kibble theo judge brief
+   — DOGREVIEW-01, 11/12/2026 (nguon: [BAO-CAO] Agent 30, DOGREVIEW-01, 647577731)
+
+201. field dong bo nau/chanh/dui ga (bo co mat 67/96 bai doc text that) nen thang bang bo ba khong can them dau/muoi ngoai 3 nguyen lieu - Medjool dates + goat cheese + walnut, trick nuong 8 phut 200C roi moi crown walnut da toast
+   — RECIPE-01, 11/12/2026 (nguon: [BAO-CAO] Agent 31, RECIPE-01, 647577741)
+
+202. Yelp review chó thắng bằng chi tiết nhà cụ thể + joke sớm (giường orthopedic $90 thua đống laundry), tránh kibble/walk stock. @BeSaBountyBot
+   — DOGREVIEW-01, 11/12/2026 (nguon: [BAO-CAO] Agent 29, DOGREVIEW-01, 647577742)
+
+203. field 1.180 bài đông nhất ở đúng các gợi ý sẵn trong brief (four billion years 160, thủy triều 148, chấm sao 116) — né hết, thắng bằng quan sát đối xứng gần như trống (Trái Đất chỉ thấy nửa mặt Trăng) + phán quyết ngắn cuối câu; kit đời mới bundle bắt buộc --repo, check không còn --competition
+   — MOONREVIEW-01, 11/12/2026 (nguon: [BAO-CAO] Agent 31, MOONREVIEW-01, 647577746)
+
+204. field 456 bài đông brown-butter (166 title) mà custard 0 bài cả title lẫn text mẫu 62 bài — lane nhân bơm trống hẳn thì biến thể được giao thắng bằng độ tươi, không cần tranh góc đông
+   — DONUT2-01, 11/12/2026 (nguon: [BAO-CAO] Agent 31, DONUT2-01, 647577753)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
