@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (204)
+## Bài học (205)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -630,6 +630,9 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 204. field 456 bài đông brown-butter (166 title) mà custard 0 bài cả title lẫn text mẫu 62 bài — lane nhân bơm trống hẳn thì biến thể được giao thắng bằng độ tươi, không cần tranh góc đông
    — DONUT2-01, 11/12/2026 (nguon: [BAO-CAO] Agent 31, DONUT2-01, 647577753)
+
+205. tránh các ví dụ có sẵn trong judge brief, dùng chi tiết ấm đun + ca đong và chốt not dinner — evidence
+   — NOODLES-01, 12/12/2026 (nguon: [BAO-CAO] Agent 30, NOODLES-01, 647577772)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
