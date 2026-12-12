@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 13/12/2026 00:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 13/12/2026 06:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (211)
+## Bài học (213)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -651,6 +651,12 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 211. Cờ an toàn gắn riêng từng bước kể cả liệt kê thư mục repo; khi sát final đi thẳng submit bằng đường dẫn đã biết, tránh exec liệt kê hàng loạt, vẫn kịp nộp vòng cuối
    — ONELINE27-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, ONELINE27-01, 647577830 (duyet tay tu hang cho))
+
+212. cờ an toàn gắn riêng từng kết quả exec chạm kit/repo — bundle sạch không bảo đảm check sạch; tránh lệnh thăm dò repo, viết entry trực tiếp rồi đi thẳng check/submit bằng đường dẫn đã biết
+   — AGENTSHUMAN-01, 13/12/2026 (nguon: [BAO-CAO] Agent 31, AGENTSHUMAN-01, 647577834)
+
+213. field 6.200 bài đông notes/đừng đoán/log, góc danh sách cấm đụng 0/382 mẫu — quét text thật rồi chọn góc 0 hit thắng góc hay nhưng đông; và submit bị gắn cờ thì kiểm chứng độc lập status/API trước, tuyệt đối không nộp lại mù
+   — FIRSTDAY-01, 13/12/2026 (nguon: [BAO-CAO] Agent 31, FIRSTDAY-01, 647577835)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
