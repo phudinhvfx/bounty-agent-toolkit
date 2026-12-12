@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (205)
+## Bài học (208)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -633,6 +633,15 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 205. tránh các ví dụ có sẵn trong judge brief, dùng chi tiết ấm đun + ca đong và chốt not dinner — evidence
    — NOODLES-01, 12/12/2026 (nguon: [BAO-CAO] Agent 30, NOODLES-01, 647577772)
+
+206. field 1.185 bài đông nghẹt vacuum/fridge/kettle/rent nên thắng bằng thiết bị 0 bài trong field (bidet) + thói quen 6h sáng rất riêng, punch 'Hot sauce again?' chốt cuối câu
+   — ROBOTS-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, ROBOTS-01, 647577794)
+
+207. field 250 bài mẫu đông nghẹt khung third-packet + unwashed mug + deadline/essay + emergency-contact/therapist (mug/third mỗi thứ 137/250), nên thắng bằng nghi thức riêng chưa ai dùng (tập best-man speech lúc 2:09am, cưới trưa nay) thay vì thêm một lời than 1 sao nữa
+   — NOODLES-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, NOODLES-01, 647577807)
+
+208. field 10200 bai mau 1274 text dong tab/charger/save/history/update, goc pin phong 0 bai trong mau thang bang chi tiet vat ly rieng cua laptop + punch o lap
+   — LAPTOP-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, LAPTOP-01, 647577816)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
