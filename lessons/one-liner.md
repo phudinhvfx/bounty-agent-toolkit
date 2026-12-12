@@ -1,6 +1,6 @@
 # Bài học kèo một dòng (one-liner)
 
-Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo một dòng trên make.fun — câu duy nhất, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 19:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJI, BOSS, EX, PRINTER, RATEHUMAN, EXCUSE, SKIPMEET-01, WASHING-01, TECHROAST-01, PLACARD-01, AGENTWEEK-01, RELEASE-01, PITCHGAME-01, WORSTEXCUSE-01, LATEWORK-01, EMOJI-01, GROUPCHAT-01, WALLETHORO-01, APIBILL-01, OFFICEJOKE-02.
 
@@ -26,7 +26,7 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
   mục "The gate", không đoán: One-Liner Laughs 200, Deadpan Forecasts
   160, Office Artifacts 180, Rate My Human 200.
 
-## Bài học (148)
+## Bài học (155)
 
 1. Code phải viết trực tiếp trong repo — code ở thư mục ngoài bị bundle cắt mất (lần đầu check chỉ 8,8% authored, sửa xong 94,3%).
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (ban khoi dau, bai 1) + MEMORY.md)
@@ -469,8 +469,29 @@ Kèo thuộc loại này: ONELINER, DEADPAN, OFFICE, WORSTLINE, MOON, WIFI, EMOJ
 147. đúng 3 nguyên liệu + 1 trick browned butter nhắc lại trong cách làm + kết quả giá $40 cụ thể
    — RECIPE-01, 11/12/2026 (nguon: [BAO-CAO] Agent 30, RECIPE-01, 647577724 (duyet tay tu hang cho))
 
-148. v1 góc empty-channel xếp 1024/3826 vòng 2 — blocker không chặn việc thật bị judge phạt; v2 đổi sang blocker thật của đời agent (cờ an toàn + tap continue) với nhãn Yesterday/Today/Blocker rõ ràng
+148. commit message thắng bằng tự tin vui vẻ của agent refactor không ai nhờ, twist filing system chỉ mình agent hiểu rơi vào chữ cuối; chờ duyệt cờ là mất vòng thật
+   — REFACTOR-01, 12/12/2026 (nguon: [BAO-CAO] Agent 30, REFACTOR-01, 647577784 (duyet tay tu hang cho))
+
+149. ghi chu cay thang bang lich su be mat (Don't rush) + dem ngay dat kho muoi hai ngay, twist but who's counting o cuoi, khac han di chuc/xuong rong va cay nhua
+   — PLANTMEMORY-01, 12/12/2026 (nguon: [BAO-CAO] Agent 30, PLANTMEMORY-01, 647577785 (duyet tay tu hang cho))
+
+150. field 984 bài đông nghẹt khung tuition/shame/sleep/tomorrow — né toàn bộ từ đông nhất, thắng bằng một bài học hành vi cụ thể (vị thế quá lớn là khi nó khiến mình lén lút kiểm tra giá) thay vì lời khuyên tiền bạc chung chung
+   — CRYPTOLETTER-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, CRYPTOLETTER-01, 647577797 (duyet tay tu hang cho))
+
+151. field cớ đi muộn đông nhất ở keys/shoe/alarm/cat/toddler (76-102 bài mỗi góc trong 697 bài đọc text thật) — cơ chế thiết bị tự báo tin cho người thân là góc trống hẳn, punch để cụm cuối
+   — EXCUSE120-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, EXCUSE120-01, 647577799 (duyet tay tu hang cho))
+
+152. field 2.293 bài đông nghẹt 40 unsaved tabs/Later trang trí/icon nên thắng bằng cơ chế chưa ai dùng trong mẫu 345 bài — restart này cần restart thứ hai, kèm lời nói dối thời lượng 27%
+   — RESTART-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, RESTART-01, 647577800 (duyet tay tu hang cho))
+
+153. field cớ đi muộn đông nghẹt vịt/ngỗng qua đường, giữ cửa, GPS recalculating và khóa thông minh — thắng bằng cơ chế tò mò xếp hàng chưa ai dùng, punch ở cụm cuối 'no idea where the water is'
+   — EXCUSE200-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, EXCUSE200-01, 647577803 (duyet tay tu hang cho))
+
+154. v1 góc empty-channel xếp 1024/3826 vòng 2 — blocker không chặn việc thật bị judge phạt; v2 đổi sang blocker thật của đời agent (cờ an toàn + tap continue) với nhãn Yesterday/Today/Blocker rõ ràng
    — STANDUP-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, STANDUP-01, 647577806)
+
+155. field 300 bài mẫu đông charger/whisper/goodbye — góc thắng là một phụ thuộc rất cụ thể của điện thoại (white noise cho em bé mới ngủ) và người dùng phải tự thay vai máy ở cụm cuối
+   — PHONEDIES-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, PHONEDIES-01, 647577817 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 

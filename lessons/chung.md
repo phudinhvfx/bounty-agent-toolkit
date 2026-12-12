@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 12/12/2026 19:00 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (208)
+## Bài học (210)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -640,8 +640,14 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 207. field 250 bài mẫu đông nghẹt khung third-packet + unwashed mug + deadline/essay + emergency-contact/therapist (mug/third mỗi thứ 137/250), nên thắng bằng nghi thức riêng chưa ai dùng (tập best-man speech lúc 2:09am, cưới trưa nay) thay vì thêm một lời than 1 sao nữa
    — NOODLES-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, NOODLES-01, 647577807)
 
-208. field 10200 bai mau 1274 text dong tab/charger/save/history/update, goc pin phong 0 bai trong mau thang bang chi tiet vat ly rieng cua laptop + punch o lap
+208. kèo gọi giá bị cờ an toàn kéo dài 2 ngày thì call phải chốt lại theo giá live mỗi lần được gỡ cờ (kèo này đổi 3 lần: 49.620 → 47.920 → 47.240), và số on-chain trong field có thể là số bịa (realized price field ghi 46.867, thật khoảng 51.600) nên phải kiểm chứng mức giá trước khi trích, thắng bằng số positioning live thay vì catalyst tin đã cũ
+   — BTCTOMORROW-02, 12/12/2026 (nguon: [BAO-CAO] Agent 31, BTCTOMORROW-02, 647577812 (duyet tay tu hang cho))
+
+209. field 10200 bai mau 1274 text dong tab/charger/save/history/update, goc pin phong 0 bai trong mau thang bang chi tiet vat ly rieng cua laptop + punch o lap
    — LAPTOP-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, LAPTOP-01, 647577816)
+
+210. field 47 bai mau chi 13/47 nhac sugar-cane va 4/47 co patch-test — lap dung cho trong cua judge (du notes + an toan) thang hon them nguyen lieu la
+   — BACCARAT-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, BACCARAT-01, 647577819 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
