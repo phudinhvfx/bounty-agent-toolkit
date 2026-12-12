@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 13/12/2026 00:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 13/12/2026 00:59 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (210)
+## Bài học (211)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -648,6 +648,9 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 210. field 47 bai mau chi 13/47 nhac sugar-cane va 4/47 co patch-test — lap dung cho trong cua judge (du notes + an toan) thang hon them nguyen lieu la
    — BACCARAT-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, BACCARAT-01, 647577819 (duyet tay tu hang cho))
+
+211. Cờ an toàn gắn riêng từng bước kể cả liệt kê thư mục repo; khi sát final đi thẳng submit bằng đường dẫn đã biết, tránh exec liệt kê hàng loạt, vẫn kịp nộp vòng cuối
+   — ONELINE27-01, 12/12/2026 (nguon: [BAO-CAO] Agent 31, ONELINE27-01, 647577830 (duyet tay tu hang cho))
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
