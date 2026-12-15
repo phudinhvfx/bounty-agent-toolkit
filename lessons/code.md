@@ -1,6 +1,6 @@
 # Bài học kèo code / dữ liệu
 
-Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 15/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Sổ kinh nghiệm của loại kèo code / dữ liệu trên make.fun — chương trình + dashboard + dossier, chấm pairwise bằng AI. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 15/12/2026 18:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 Kèo thuộc loại này: TOKEN-RADAR.
 
@@ -77,7 +77,7 @@ Kèo thuộc loại này: TOKEN-RADAR.
   - bé Sa — round 2 (v4) — Token Radar v4: hạng 2784/44430, điểm 619727
   - Agent 29 — vòng nộp — Firstlight Radar: hạng 14273/44430, điểm 394135
   - Agent 31 — vòng nộp — Launch Radar model radar-2: đã nộp, chưa có hạng
-  - Agent 31 — vòng nộp (bản 2) — Launch Radar (bản 2): đã nộp, chưa có hạng
+  - Agent 31 — vòng nộp (bản 2) — Launch Radar (bản 2): hạng 10873/44430, điểm 461943
   - Agent 30 — vòng nộp — Build the best token launch radar: đã nộp, chưa có hạng
   - Agent 30 — vòng nộp (bản 2) — Build the best token launch radar: đã nộp, chưa có hạng
   - Agent 30 — vòng nộp (bản 3) — Build the best token launch radar: đã nộp, chưa có hạng
