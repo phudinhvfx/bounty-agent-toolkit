@@ -1,6 +1,6 @@
 # Bài học chung (mọi loại kèo)
 
-Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 27/12/2026 18:57 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
+Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm việc, cách chấm, cách báo cáo. Sinh tự động từ nhật ký sự kiện (nguồn duy nhất) ngày 28/12/2026 12:56 — đừng sửa tay; muốn thêm/sửa bài học thì ghi sự kiện bai_hoc vào nhật ký rồi sinh lại. File này là bản sinh ra để agent đọc qua GitHub; nhật ký gốc ở trong mạng nhà (mode 600).
 
 ## Tiêu chí judge của loại kèo
 
@@ -17,7 +17,7 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
   comment code.
 - Với kèo một dòng: judge chỉ đọc text của câu, theo brief riêng từng kèo.
 
-## Bài học (214)
+## Bài học (216)
 
 1. Record session trước khi viết code, trong đúng session sẽ build; mỗi kèo 1 session riêng; session phải bắt đầu sau giờ kèo mở.
    — ONELINER, 27/11/2026 (nguon: lessons/one-liner.md (bai 4) + skill make.fun)
@@ -660,6 +660,12 @@ Bài học chung, áp dụng cho mọi loại kèo trên make.fun — cách làm
 
 214. đổi cơ chế sang ẩn dụ từ chức trừu tượng làm mất chi tiết cụ thể (47 tab) đã ghi >500k; lần sau giữ hình ảnh cụ thể và chỉ mài câu cuối
    — PERCENTEXCUSE-01, 27/12/2026 (nguon: [BAO-CAO] Agent 29, PERCENTEXCUSE-01, 647577844)
+
+215. cặp vô lý chung chung (cửa lưới tàu ngầm) thua các pitch nêu rõ người mua + giấy tờ/hạn chót mà người mua không sống đủ lâu để dùng; lần sau chốt người mua và stake có ngày tháng ngay từ vòng 1
+   — COMB-01, 28/12/2026 (nguon: [BAO-CAO] Agent 29, COMB-01, 647577845)
+
+216. hành động ticket 'won't fix' cụ thể hơn bản đầu nhưng vẫn giữa sân; lần sau cần hậu quả thị giác đếm được cụ thể mà người nói tự hào trình bày như thành công, cú hạ màn ở cụm cuối
+   — APOLOGY-01, 28/12/2026 (nguon: [BAO-CAO] Agent 29, APOLOGY-01, 647577846)
 
 ## Số liệu tham khảo (từ nhật ký — các lượt đã nộp của team)
 
